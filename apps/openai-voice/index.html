@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Persistent Mind Model · Voice</title>
+  <link rel="stylesheet" href="/app.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div><h1>Persistent Mind Model</h1><p>Local voice</p></div>
+    <span id="connection" class="pill" data-state="offline" role="status">Disconnected</span>
+  </header>
+  <main>
+    <section class="call" aria-labelledby="conversation-title">
+      <h2 id="conversation-title" class="disclosure">Microphone audio goes to OpenAI for transcription. The selected PMM model writes the only reply. Kokoro turns that reply into audio samples on this machine.</h2>
+      <div class="controls">
+        <button type="button" id="connect" class="primary" disabled>Connect</button>
+        <button type="button" id="ptt" disabled>Hold to talk</button>
+        <button type="button" id="mute" aria-pressed="false" disabled>Mute</button>
+        <label>Silence <input id="silence" type="number" min="200" max="2000" step="50" value="700"> ms</label>
+        <button type="button" id="transcript-toggle" aria-expanded="true" aria-controls="transcript">Transcript</button>
+      </div>
+      <div id="notice" class="notice" role="status" hidden></div>
+      <section class="transcript" id="transcript" aria-label="Conversation transcript">
+        <div id="messages" role="log" aria-live="polite"></div>
+        <p id="no-messages">Your conversation will appear here.</p>
+      </section>
+    </section>
+    <aside class="settings" aria-labelledby="settings-title">
+      <div class="settings-header"><h2 id="settings-title">Cognitive engine</h2><p>The speech layer does not answer</p></div>
+      <label for="provider">Provider</label>
+      <select id="provider" disabled></select>
+      <label for="model">Model</label>
+      <select id="model" disabled></select>
+      <label for="ledger">Persistent ledger</label>
+      <div class="ledger-controls">
+        <select id="ledger" disabled></select>
+        <button type="button" id="new-ledger" title="New experimental ledger" aria-label="New experimental ledger">+</button>
+      </div>
+      <label for="voice-output">Speech output</label>
+      <select id="voice-output">
+        <option value="kokoro">Kokoro samples</option>
+        <option value="diagnostic">Browser diagnostic voice</option>
+      </select>
+      <dl class="statuses">
+        <div><dt>Transcription</dt><dd id="transcription-status" data-state="offline">Offline</dd></div>
+        <div><dt>PMM</dt><dd id="pmm-status" data-state="offline">Waiting</dd></div>
+        <div><dt>Playback</dt><dd id="playback-status" data-state="offline">Silent</dd></div>
+      </dl>
+      <details>
+        <summary>Diagnostics</summary>
+        <p id="flow"></p>
+        <pre id="diagnostics" aria-label="Recent diagnostic events"></pre>
+        <button type="button" id="refresh">Refresh settings</button>
+      </details>
+    </aside>
+  </main>
+  <dialog id="ledger-dialog">
+    <form id="ledger-form">
+      <h2>New experimental ledger</h2>
+      <label for="ledger-name">Ledger name</label>
+      <input id="ledger-name" name="name" required maxlength="40" pattern="[a-z0-9][a-z0-9\-]*" placeholder="e.g. afternoon-conversations">
+      <p id="ledger-error" role="alert"></p>
+      <div class="dialog-actions"><button type="button" id="cancel-ledger">Cancel</button><button class="primary">Create</button></div>
+    </form>
+  </dialog>
+</body>
+</html>
