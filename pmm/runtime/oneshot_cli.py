@@ -51,7 +51,7 @@ def resolve_provider_and_model(
     model_prefix = None
     if resolved_model and ":" in resolved_model:
         prefix_part, model_part = resolved_model.split(":", 1)
-        if prefix_part.lower() in ("openai", "ollama", "dummy"):
+        if prefix_part.lower() in ("openai", "opencode-go", "ollama", "dummy"):
             model_prefix = prefix_part.lower()
             resolved_model = model_part
 
@@ -74,7 +74,7 @@ def resolve_provider_and_model(
             resolved_provider = env_provider.lower() if env_provider else "ollama"
 
     resolved_provider = resolved_provider.lower()
-    if resolved_provider not in ("openai", "ollama", "dummy"):
+    if resolved_provider not in ("openai", "opencode-go", "ollama", "dummy"):
         raise ValueError(f"Unknown or unsupported provider: {resolved_provider}")
 
     return resolved_provider, resolved_model
@@ -99,6 +99,14 @@ def instantiate_adapter(
         from pmm.adapters.ollama_adapter import OllamaAdapter
 
         return OllamaAdapter(
+            model=model,
+            output_budget_tokens=output_budget_tokens,
+            output_budget_source=output_budget_source,
+        )
+    elif provider == "opencode-go":
+        from pmm.adapters.opencode_adapter import OpenCodeGoAdapter
+
+        return OpenCodeGoAdapter(
             model=model,
             output_budget_tokens=output_budget_tokens,
             output_budget_source=output_budget_source,

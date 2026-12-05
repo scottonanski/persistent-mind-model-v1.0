@@ -1,0 +1,11 @@
+2026-10-14T21:17:33Z start bm25_reference
+claude-review/discovery_eval/runs/bm25_reference
+2026-10-14T21:17:34Z harness bm25_reference exit 0
+DOES NOT QUALIFY
+2026-10-14T21:17:34Z score bm25_reference exit 0
+2026-10-14T21:17:34Z start embeddinggemma_exact
+claude-review/discovery_eval/runs/embeddinggemma_exact
+2026-10-14T21:18:36Z harness embeddinggemma_exact exit 0
+DOES NOT QUALIFY
+2026-10-14T21:18:36Z score embeddinggemma_exact exit 0
+2026-10-14T21:18:36Z start gemma4_reads_catalogue

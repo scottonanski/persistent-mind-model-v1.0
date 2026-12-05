@@ -1,0 +1,18 @@
+{
+  "authorship": "assistant authored; no production history extracted",
+  "canonical_pmm_schema": false,
+  "corpus_id": "pmm-catalogue-discovery-v1",
+  "definition_version_count": 52,
+  "query_count": 36,
+  "sha256": {
+    "AUDIT.md": "e4d6e20bcf26551969e8b553829a007a9d027183acb022ca34b23da86fc8ef0a",
+    "README.md": "830074f71f8777749fb536a24362937a79ce77e206f132005227911a7df3e45b",
+    "inputs/catalogue.json": "5446cb7317a3a2200d2357deacaa448a25f9e0f189a49bea1cbab0edaced24ca",
+    "inputs/profiles.json": "331f2f2883c18273a25aabd73ac5a77c49182a5e01911323ef3023df97b3107d",
+    "inputs/queries.json": "e8b2e77d7dc77cdd8740dc09efd574845b63e2c353633fc77d021c13635fd29c",
+    "oracle/graph.json": "446ea1807f85016dadf110c95bebdb72e861df3472bfc1634b723f4430a5b3b1",
+    "oracle/labels.json": "cfc473bddadc0a23ba62ff7873f79893e8de037441e5def2d7c3bcfd95c5ba8f",
+    "verify.py": "9c397d519ec1a56a82b1e22915d61a150a01529b88c4c89d8a4cdee33742c123"
+  },
+  "status": "frozen authored fixture; independent semantic review pending"
+}

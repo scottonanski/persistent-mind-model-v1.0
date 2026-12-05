@@ -1,0 +1,47 @@
+{
+  "diagnostic_only": true,
+  "fixture_manifest_sha256": "0da587ffe29ec02008d573a7f40f7ca47ce71886215a1be8ba970f6dd907ea8a",
+  "prior_registration_sha256": "12509db534ab535dbc0729b8b958ae362e4f6f9f4756a48a3f0b64d01f853b77",
+  "config": {
+    "mechanism_id": "gemma4-local-installed-numbered-diagnostic-2026-11-12",
+    "model": "gemma4:latest",
+    "model_digest": "dc35e8d9c6061baa6f0fa870975ab6932e2542b579b13ea0f199fa4bb7300c9c",
+    "ollama_host": "http://127.0.0.1:11434",
+    "ollama_version": "0.40.15",
+    "model_details": {
+      "parent_model": "gemma4-validation-20260929:e4b-imatrix-attention-q6-q8-draft2",
+      "format": "gguf",
+      "family": "gemma4",
+      "families": [
+        "gemma4"
+      ],
+      "parameter_size": "7.5B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 2560,
+      "runner": "llamacpp"
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 7,
+      "num_ctx": 16384,
+      "num_predict": 8192
+    },
+    "think": true,
+    "truncate": false,
+    "shift": false,
+    "timeout_seconds": 1800,
+    "system_prompt": "You find which stored concept meanings could be relevant to a question. You do not answer the question and you do not explain.",
+    "prompt_template": "Question: {question}\n\nStored meanings (choice number: meaning):\n{definitions}\n\nReturn the choice numbers of up to {k} stored meanings that could be relevant to the question, most relevant first. If the question could mean several different things, include meanings for each reading. Use only choice numbers from the list above, each at most once. If none are relevant, return an empty list. Also return number_relevant: how many stored meanings in the list you judge relevant in total, even if that is more than {k}.",
+    "selection_interface": "Each definition the adapter receives is given a local choice number 1..N in the order the harness supplied it. The model returns choice numbers, never IDs. The reply is constrained by a JSON schema (integer choices limited to 1..N, at most k, unique); the adapter then checks it again strictly. Each number maps deterministically to its exact definition_ref through the saved choice_map, which is kept in raw_output for replay. Anything outside the rules (a number outside 1..N, a repeat, more than k, a non-integer, a string or ID) makes the call invalid_result with no candidates. Nothing is fuzzy-corrected.",
+    "evaluation_informed": "yes: designed after seeing gemma4-12b-reads-catalogue-v1 return a miscopied ID in a diagnostic on evaluation question q-018, and a k=1 over-return on q-001. Results on corpus v2 are not independent evidence.",
+    "context_rule": "Ollama is called with think=true, truncate=false and shift=false, so a prompt longer than num_ctx is rejected instead of silently cut, and a generation that fills the context stops instead of discarding the start of the prompt. Before scored runs, context_check.py must show every formatted prompt + num_predict fits num_ctx. At run time a trial is invalid_result if the prompt is rejected for length, if prompt_eval_count is missing, if the final phase's prompt_eval_count + eval_count exceeds num_ctx, or if done_reason is not 'stop' (the thinking or the answer was cut off).",
+    "thinking_record": "Thinking text is kept only in the run record's raw_output (an operational experiment artifact under the harness --out directory). The adapter never writes to PMM, and thinking must not enter PMM's thought history.",
+    "search_mode": "exact",
+    "search_mode_note": "every eligible definition is shown to the model; there is no index",
+    "temporal_use": "none"
+  },
+  "config_sha256": "ddb82c07211b8447fa192198239dcb574573672a33bf39806df48dc7bbd52e1b",
+  "wall_limit_seconds": 300,
+  "worker_deadline_seconds": 258
+}

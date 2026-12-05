@@ -1,0 +1,629 @@
+{
+  "definitions": [
+    {
+      "concept_handle": "c_00c944424269",
+      "definition": "Treating a written musical rest as an intentional interval of silence within a performance.",
+      "definition_ref": "c_00c944424269@1",
+      "introduced_at": 43,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-043"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_03a33bb6a24c",
+      "definition": "Distinguishing directly witnessed observations from explanations inferred from them.",
+      "definition_ref": "c_03a33bb6a24c@1",
+      "introduced_at": 14,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-014"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_0fa313a325fe",
+      "definition": "Ordering an already admitted set of candidates without inventing additional eligible items.",
+      "definition_ref": "c_0fa313a325fe@1",
+      "introduced_at": 24,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-024"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_1512cc4218af",
+      "definition": "Using a checksum to detect changed bytes without treating byte integrity as evidence of truth.",
+      "definition_ref": "c_1512cc4218af@1",
+      "introduced_at": 20,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-020"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_152ee60cb958",
+      "definition": "Expressing the range of plausible values around an estimate instead of reporting unjustified precision.",
+      "definition_ref": "c_152ee60cb958@1",
+      "introduced_at": 5,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-005"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_2092469f3f43",
+      "definition": "Separating a demonstration prototype's success from evidence of dependable repeated operation.",
+      "definition_ref": "c_2092469f3f43@1",
+      "introduced_at": 29,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-029"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_2e4c161cc783",
+      "definition": "Retaining seed provenance so a later grower can distinguish known parentage from an unsupported label.",
+      "definition_ref": "c_2e4c161cc783@1",
+      "introduced_at": 34,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-034"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_35b409da25dc",
+      "definition": "Preserving what was said without treating its recording as endorsement of the statement.",
+      "definition_ref": "c_35b409da25dc@1",
+      "introduced_at": 8,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-008"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_4b55eea17cca",
+      "definition": "Distinguishing changes in musical loudness from changes in pitch.",
+      "definition_ref": "c_4b55eea17cca@1",
+      "introduced_at": 47,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-047"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_53fad2f8e4ab",
+      "definition": "Confirming component alignment before making an irreversible locating hole.",
+      "definition_ref": "c_53fad2f8e4ab@1",
+      "introduced_at": 30,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-030"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_577d70829776",
+      "definition": "Distinguishing the direction a traveller faces from the fixed north direction on a map.",
+      "definition_ref": "c_577d70829776@1",
+      "introduced_at": 39,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-039"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_5e440be29d2d",
+      "definition": "Adjusting an instrument's pitch against a shared acoustic reference before playing together.",
+      "definition_ref": "c_5e440be29d2d@1",
+      "introduced_at": 44,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-044"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_5f63d4ecab4b",
+      "definition": "Distinguishing seasonal dormancy from death when a plant temporarily stops growing.",
+      "definition_ref": "c_5f63d4ecab4b@1",
+      "introduced_at": 32,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-032"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_620b9c0d3bc0",
+      "definition": "Making stored energy unavailable before inspecting machinery that could otherwise move unexpectedly.",
+      "definition_ref": "c_620b9c0d3bc0@1",
+      "introduced_at": 25,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-025"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_65811060cc8f",
+      "definition": "Preserving the written order of a composition while allowing different expressive performances.",
+      "definition_ref": "c_65811060cc8f@1",
+      "introduced_at": 48,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-048"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_674af58d2a01",
+      "definition": "Keeping older experiences eligible for recall even when more recent material fills the immediate conversation.",
+      "definition_ref": "c_674af58d2a01@1",
+      "introduced_at": 12,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-012"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_6994283954d1",
+      "definition": "A bank as an institution that keeps deposits and maintains customer accounts.",
+      "definition_ref": "c_6994283954d1@1",
+      "introduced_at": 42,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-042"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_7583d24864db",
+      "definition": "Checking consent before passing another person's private material to a third party.",
+      "definition_ref": "c_7583d24864db@1",
+      "introduced_at": 15,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-015"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_7a2c1824ff26",
+      "definition": "Comparing reported measurement magnitude with an independent standard to estimate systematic error.",
+      "definition_ref": "c_7a2c1824ff26@1",
+      "introduced_at": 3,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-003"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_7ee0c60e7ade",
+      "definition": "Recognizing that increased effort can conceal a worn cutting edge rather than solve the underlying problem.",
+      "definition_ref": "c_7ee0c60e7ade@1",
+      "introduced_at": 26,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-026"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_7f0024686838",
+      "definition": "Distinguishing emphasis on particular beats from the overall speed of a musical passage.",
+      "definition_ref": "c_7f0024686838@1",
+      "introduced_at": 45,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-045"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_801050067d82",
+      "definition": "A river bank as the sloping ground that borders a watercourse.",
+      "definition_ref": "c_801050067d82@1",
+      "introduced_at": 41,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-041"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_86a98e67cc8b",
+      "definition": "Rebuilding derived state from preserved records when a projection has fallen behind its source history.",
+      "definition_ref": "c_86a98e67cc8b@1",
+      "introduced_at": 22,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-022"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_89f2c4ce8b23",
+      "definition": "Establishing a probe's electrical orientation with a known reference before accepting its output.",
+      "definition_ref": "c_89f2c4ce8b23@1",
+      "introduced_at": 2,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-002"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_8bda7c1da4f6",
+      "definition": "Distinguishing loss of battery charge from a faulty sensing element when a device stops responding.",
+      "definition_ref": "c_8bda7c1da4f6@1",
+      "introduced_at": 6,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-006"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_8dbad1bfb317",
+      "definition": "Maintaining clean, sharp pruning tools to reduce damage at the cut.",
+      "definition_ref": "c_8dbad1bfb317@1",
+      "introduced_at": 35,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-035"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_90906efe2124",
+      "definition": "Allowing for dimensional changes caused by temperature when assessing the fit of joined parts.",
+      "definition_ref": "c_90906efe2124@1",
+      "introduced_at": 28,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-028"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_9529fbd51313",
+      "definition": "Durably preserving a nondeterministic computation's actual output when reconstructing it by rerunning is unreliable.",
+      "definition_ref": "c_9529fbd51313@1",
+      "introduced_at": 21,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-021"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_9772e23ee07e",
+      "definition": "Recognizing that flowering alone does not establish successful pollen transfer or fruit formation.",
+      "definition_ref": "c_9772e23ee07e@1",
+      "introduced_at": 36,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-036"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_a332902e124c",
+      "definition": "Notifying a collaborator when a previously agreed handoff cannot be completed as promised.",
+      "definition_ref": "c_a332902e124c@1",
+      "introduced_at": 13,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-013"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_a66e20e77c44",
+      "definition": "Keeping an independently recoverable copy rather than relying on synchronization that also propagates deletion.",
+      "definition_ref": "c_a66e20e77c44@1",
+      "introduced_at": 19,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-019"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_a66e20e77c44",
+      "definition": "Keeping an independently recoverable copy and verifying through restoration that it can actually recover lost material.",
+      "definition_ref": "c_a66e20e77c44@2",
+      "introduced_at": 902,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-r003"
+      },
+      "supersedes": "c_a66e20e77c44@1",
+      "version": 2
+    },
+    {
+      "concept_handle": "c_a770511d879a",
+      "definition": "Confirming that meeting participants interpret an appointment as the same instant despite different local clocks.",
+      "definition_ref": "c_a770511d879a@1",
+      "introduced_at": 18,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-018"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_a85bd112ffef",
+      "definition": "Undertaking an explicit obligation that constrains one's later conduct.",
+      "definition_ref": "c_a85bd112ffef@1",
+      "introduced_at": 10,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-010"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_a85bd112ffef",
+      "definition": "Undertaking an explicit obligation whose scope, completion condition and later revision remain inspectable.",
+      "definition_ref": "c_a85bd112ffef@2",
+      "introduced_at": 901,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-r002"
+      },
+      "supersedes": "c_a85bd112ffef@1",
+      "version": 2
+    },
+    {
+      "concept_handle": "c_ae14bd3d9042",
+      "definition": "Leaving time between dependent travel stages so a small delay does not invalidate the entire itinerary.",
+      "definition_ref": "c_ae14bd3d9042@1",
+      "introduced_at": 37,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-037"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_ae14bd3d9042",
+      "definition": "Leaving time between dependent travel stages and maintaining an alternative route when a missed connection would be consequential.",
+      "definition_ref": "c_ae14bd3d9042@2",
+      "introduced_at": 903,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-r004"
+      },
+      "supersedes": "c_ae14bd3d9042@1",
+      "version": 2
+    },
+    {
+      "concept_handle": "c_b0c807921faa",
+      "definition": "Using rehearsal mistakes as information about what needs practice rather than hiding them from feedback.",
+      "definition_ref": "c_b0c807921faa@1",
+      "introduced_at": 46,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-046"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_b17743b16056",
+      "definition": "Choosing typography and layout for an exhibition poster whose title is Zirconium Transducers and whose subtitle is Polarity.",
+      "definition_ref": "c_b17743b16056@1",
+      "introduced_at": 4,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-004"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_b51e95015a00",
+      "definition": "Correcting an earlier shared assertion and identifying who may still rely on it.",
+      "definition_ref": "c_b51e95015a00@1",
+      "introduced_at": 16,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-016"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_b5884db26086",
+      "definition": "Checking moisture near roots rather than assuming a dry soil surface means the entire pot needs water.",
+      "definition_ref": "c_b5884db26086@1",
+      "introduced_at": 31,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-031"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_b793ed09ce3c",
+      "definition": "Separating execution diagnostics from deliberate reflections on experience.",
+      "definition_ref": "c_b793ed09ce3c@1",
+      "introduced_at": 9,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-009"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_bd460a84ba42",
+      "definition": "Considering inadequate illumination as a distinct explanation for weak plant growth instead of automatically adding water.",
+      "definition_ref": "c_bd460a84ba42@1",
+      "introduced_at": 33,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-033"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_c5492e9b1341",
+      "definition": "Balancing carried luggage against a fixed weight allowance before departure.",
+      "definition_ref": "c_c5492e9b1341@1",
+      "introduced_at": 40,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-040"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_c98b5ac290ea",
+      "definition": "Checking whether measuring equipment relies on untested operating conditions.",
+      "definition_ref": "c_c98b5ac290ea@1",
+      "introduced_at": 1,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-001"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_d9d042508bd1",
+      "definition": "Distinguishing a scheduled instant from the local clock representation used to display it.",
+      "definition_ref": "c_d9d042508bd1@1",
+      "introduced_at": 38,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-038"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_dd29eb39b2c5",
+      "definition": "Distinguishing a recorded association from demonstrated cause and effect.",
+      "definition_ref": "c_dd29eb39b2c5@1",
+      "introduced_at": 23,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-023"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_e7079add06b0",
+      "definition": "Distinguishing a declared intention from evidence that the promised act actually occurred.",
+      "definition_ref": "c_e7079add06b0@1",
+      "introduced_at": 11,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-011"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_ef0716c29a2e",
+      "definition": "Assigning a collaborator a bounded responsibility without granting authority over unrelated decisions.",
+      "definition_ref": "c_ef0716c29a2e@1",
+      "introduced_at": 17,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-017"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_fb3a50de072e",
+      "definition": "Reconsidering a conclusion when later observations conflict with the evidence that originally supported it.",
+      "definition_ref": "c_fb3a50de072e@1",
+      "introduced_at": 7,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-007"
+      },
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "concept_handle": "c_fb3a50de072e",
+      "definition": "Reconsidering a conclusion after independently checking whether conflicting later observations are reliable, while preserving the earlier reasoning.",
+      "definition_ref": "c_fb3a50de072e@2",
+      "introduced_at": 900,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-r001"
+      },
+      "supersedes": "c_fb3a50de072e@1",
+      "version": 2
+    },
+    {
+      "concept_handle": "c_ffc6d2a379f0",
+      "definition": "Checking that quantities use compatible units before combining or comparing them.",
+      "definition_ref": "c_ffc6d2a379f0@1",
+      "introduced_at": 27,
+      "provenance": {
+        "kind": "authored_fixture",
+        "record_id": "def-027"
+      },
+      "supersedes": null,
+      "version": 1
+    }
+  ],
+  "schema": "authored-catalogue-fixture-v1"
+}

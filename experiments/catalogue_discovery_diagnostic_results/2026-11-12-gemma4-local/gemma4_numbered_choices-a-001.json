@@ -1,0 +1,156 @@
+{
+  "case": "a-001",
+  "input_sha256": "bfbc22246f61be5df482651193303171bcdb6ee4b7dc36a4ff3ee2553d0f1d67",
+  "k": 5,
+  "prompt_check": {
+    "prompt_sha256": "79a49b1ded81364f433859563d8f59e6ab6ca21afbfff4769d4c9058e01675e4",
+    "prompt_tokens": 590,
+    "fits": true
+  },
+  "candidates": [
+    {
+      "definition_ref": "c_ae8fc613@1"
+    },
+    {
+      "definition_ref": "c_73fd0e22@1"
+    },
+    {
+      "definition_ref": "c_b4e2f106@1"
+    },
+    {
+      "definition_ref": "c_6bd91e80@1"
+    },
+    {
+      "definition_ref": "c_387d160b@1"
+    }
+  ],
+  "status": [
+    "exposed"
+  ],
+  "limits": {
+    "candidate_limit_applied": false,
+    "work_exhausted": false
+  },
+  "coverage": {
+    "catalogue_membership": [
+      "c_6bd91e80@1",
+      "c_b4e2f106@1",
+      "c_518c049a@1",
+      "c_73fd0e22@1",
+      "c_a721c4e9@1",
+      "c_0c69b357@1",
+      "c_ae8fc613@1",
+      "c_c3a8f470@1",
+      "c_4a1b905f@1",
+      "c_d0e27853@1",
+      "c_387d160b@1",
+      "c_fcae49d1@1",
+      "c_682d3fe1@1",
+      "c_f36a17c4@1",
+      "c_2d01e39f@1",
+      "c_1c5bdc38@1",
+      "c_90be21fa@1",
+      "c_efcb4a37@1",
+      "c_32e91ab8@1",
+      "c_5eb36482@1",
+      "c_dd72af8c@1",
+      "c_087a46de@1",
+      "c_113fb6d5@1",
+      "c_9ea3b078@1"
+    ],
+    "indexed_membership": [
+      "c_6bd91e80@1",
+      "c_b4e2f106@1",
+      "c_518c049a@1",
+      "c_73fd0e22@1",
+      "c_a721c4e9@1",
+      "c_0c69b357@1",
+      "c_ae8fc613@1",
+      "c_c3a8f470@1",
+      "c_4a1b905f@1",
+      "c_d0e27853@1",
+      "c_387d160b@1",
+      "c_fcae49d1@1",
+      "c_682d3fe1@1",
+      "c_f36a17c4@1",
+      "c_2d01e39f@1",
+      "c_1c5bdc38@1",
+      "c_90be21fa@1",
+      "c_efcb4a37@1",
+      "c_32e91ab8@1",
+      "c_5eb36482@1",
+      "c_dd72af8c@1",
+      "c_087a46de@1",
+      "c_113fb6d5@1",
+      "c_9ea3b078@1"
+    ],
+    "index_build_id": "gemma4nc-dc35e8d9c606-fresh-ambiguity-24",
+    "search_mode": "exact",
+    "approximation": null,
+    "searched_extent": {
+      "kind": "all_indexed"
+    },
+    "unsearched": [],
+    "missing_from_index": [],
+    "admission": {
+      "rule": "model lists up to k choice numbers; candidate_limit_applied when it reports more relevant than k",
+      "qualified_count": 5
+    }
+  },
+  "raw_output": {
+    "ranking": [
+      "c_ae8fc613@1",
+      "c_73fd0e22@1",
+      "c_b4e2f106@1",
+      "c_6bd91e80@1",
+      "c_387d160b@1"
+    ],
+    "choices": [
+      7,
+      4,
+      2,
+      1,
+      11
+    ],
+    "choice_map": {
+      "1": "c_6bd91e80@1",
+      "2": "c_b4e2f106@1",
+      "3": "c_518c049a@1",
+      "4": "c_73fd0e22@1",
+      "5": "c_a721c4e9@1",
+      "6": "c_0c69b357@1",
+      "7": "c_ae8fc613@1",
+      "8": "c_c3a8f470@1",
+      "9": "c_4a1b905f@1",
+      "10": "c_d0e27853@1",
+      "11": "c_387d160b@1",
+      "12": "c_fcae49d1@1",
+      "13": "c_682d3fe1@1",
+      "14": "c_f36a17c4@1",
+      "15": "c_2d01e39f@1",
+      "16": "c_1c5bdc38@1",
+      "17": "c_90be21fa@1",
+      "18": "c_efcb4a37@1",
+      "19": "c_32e91ab8@1",
+      "20": "c_5eb36482@1",
+      "21": "c_dd72af8c@1",
+      "22": "c_087a46de@1",
+      "23": "c_113fb6d5@1",
+      "24": "c_9ea3b078@1"
+    },
+    "response": "{\n\"choices\": [7, 4, 2, 1, 11],\n\"number_relevant\": 5\n}",
+    "thinking": "Thinking Process:\n\n1.  **Analyze the Question:** The question is \"Can we proceed without checking the seal?\" This implies a decision point regarding whether a necessary inspection/verification (\"checking the seal\") must be performed before moving forward (\"proceed\").\n\n2.  **Analyze the Concept \"Seal\":** The word \"seal\" can have multiple meanings:\n    *   A physical closure/stamp (tamper-evident seal, official seal).\n    *   A gasket/O-ring (pressure seal).\n    *   A digital/cryptographic signature/authentication credential (digital seal).\n    *   A decorative graphic/logo (brand seal).\n\n3.  **Scan Stored Meanings for Relevance (Focusing on \"Check\" and \"Seal/Verification\"):**\n\n    *   1: Confirm that the authentication credential is active and authorized... (Relates to digital/security seal/authentication). -> **Relevant**\n    *   2: Inspect a pressure-boundary gasket or O-ring for damage and leakage... (Relates to physical seal/gasket). -> **Relevant**\n    *   3: Decide where to place a diagram legend... (Not related to seals).\n    *   4: Verify that a published document is genuine by inspecting the issuing office\u2019s official stamp or embossed mark. (Relates to official seal/stamp). -> **Relevant**\n    *   5: Confirm the tonal center and mode... (Music, not seals).\n    *   6: Replace worn lettering... (Not related to seals).\n    *   7: Inspect the intact tamper-evident closure on a package prior to shipping or transferring custody. (Relates directly to checking a physical seal/closure). -> **Highly Relevant**\n    *   8: Confirm the available metal device actually operates the door lock... (Lock mechanism, not necessarily a seal check).\n    *   9: Record the warehouse temperature... (Temperature, not seals).\n    *   10: Confirm that the cable plugs are seated... (Connection, not seals).\n    *   11: Check whether the decorative seal graphic has the right color... (Relates to a decorative seal/logo). -> **Relevant**\n    *   12: Check that the keynote speaker has the latest schedule... (Conference logistics, not seals).\n    *   13: Collect comments on how clear the draft text is... (Editing, not seals).\n    *   14: Choose the tempo... (Music, not seals).\n    *   15: Check the diameter and thread profile of a bolt... (Mechanical parts, not seals).\n    *   16: Inspect painted exterior panels... (Cosmetic inspection, not seals).\n    *   17: Set the collection date... (Logistics, not seals).\n    *   18: Check that rows in a database have unique identifiers... (Data integrity, not seals).\n    *   19: Set the duration of a battery test... (Electrical testing, not seals).\n    *   20: Check the check-in desk assignment... (Logistics, not seals).\n    *   21: Record wildlife sightings... (Observation, not seals).\n    *   22: Verify that a compressed file can be unpacked... (File integrity, not seals).\n    *   23: Choose which parts of a project budget to cut... (Finance, not seals).\n    *   24: Check the orientation of a label... (Labeling, not seals).\n\n4.  **Select and Rank the Most Relevant Meanings:**\n\n    *   7 (Tamper-evident closure/package seal) - Most direct interpretation of \"checking the seal\" before proceeding.\n    *   4 (Official stamp/embossed mark) - Highly relevant for document verification (a common use of \"seal\").\n    *   2 (Pressure-boundary gasket/O-ring) - Relevant for physical equipment safety checks.\n    *   1 (Authentication credential) - Relevant for digital/security seals.\n    *   11 (Decorative seal graphic) - Relevant if the \"seal\" is purely aesthetic, though less critical for \"proceeding.\"\n\n5.  **Final Selection (Max 5):** 7, 4, 2, 1, 11.\n\n6.  **Format Output:** List the chosen numbers and the total count. (7, 4, 2, 1, 11). Total count: 5."
+  },
+  "resources": {
+    "query_seconds": 4.640660824996303,
+    "answer_phase_prompt_tokens": 590,
+    "answer_tokens": 981,
+    "thinking_stream_chunks": 822,
+    "answer_stream_chunks": 32,
+    "thinking_chars": 3720,
+    "answer_seconds": 4.536623,
+    "total_seconds_reported": 4.629452668
+  },
+  "replay_matches": true,
+  "case_seconds": 17.386
+}

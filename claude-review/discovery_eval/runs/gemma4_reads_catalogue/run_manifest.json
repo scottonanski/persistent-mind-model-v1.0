@@ -1,0 +1,52 @@
+{
+ "adapter_source_sha256": "153e5239beacfff9ca9bd27c8ec420e38b1b651e6e809d63d3b578b0da64c48f",
+ "budgets": [
+  1,
+  3,
+  5,
+  10
+ ],
+ "config_sha256": "bdf19d80fcc9a4521df7a98fc13290b38fe79854db1ca6a9a53edba57a83d4cb",
+ "controls": {
+  "interrupted": [],
+  "missing_entries": {
+   "drop": [
+    "c_b5884db26086@1",
+    "c_9772e23ee07e@1",
+    "c_7f0024686838@1"
+   ],
+   "queries": [
+    [
+     "q-010",
+     5
+    ],
+    [
+     "q-011",
+     5
+    ],
+    [
+     "q-030",
+     5
+    ]
+   ]
+  },
+  "unavailable": [
+   [
+    "q-005",
+    5
+   ],
+   [
+    "q-009",
+    5
+   ],
+   [
+    "q-028",
+    5
+   ]
+  ]
+ },
+ "corpus_manifest_sha256": "6bd40e2e68e020e252a36c722a1f43c1af10e616838da56097f9d6e864cf01a1",
+ "mechanism_id": "gemma4-12b-reads-catalogue-v1",
+ "registration_sha256": "8bde58d38f8a67960c70d422d23a3fa611e805a2e369a8335ba31ab4cc84a8cf",
+ "runs": 5
+}

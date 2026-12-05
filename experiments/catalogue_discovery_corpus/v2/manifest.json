@@ -1,0 +1,26 @@
+{
+  "authorship": "definitions and initial labels assistant authored; four meaning-group assignments user-adjudicated after blind comparison",
+  "canonical_pmm_schema": false,
+  "changed_query_ids": [
+    "q-001",
+    "q-002",
+    "q-017",
+    "q-018"
+  ],
+  "corpus_id": "pmm-catalogue-discovery-v2",
+  "definition_version_count": 52,
+  "human_adjudication_sha256": "ef4e782dc445ced31bb70acd4c15ba7b925294ad3bfb1e938a17e1616b67aedb",
+  "parent_manifest_sha256": "344a53d53e7272bdb8c380e697b72c226071c3bc8989b5a7907c406fa7b30ab0",
+  "query_count": 36,
+  "sha256": {
+    "AUDIT.md": "c52db5e70d3cef963df27c109484d0fd7b12c6396284a9e3901ee000f5a143a1",
+    "README.md": "f4b2df20c5666b38f46d9ed87ae1c203d7b001ffea3cb25740bb4ec154241c24",
+    "inputs/catalogue.json": "5446cb7317a3a2200d2357deacaa448a25f9e0f189a49bea1cbab0edaced24ca",
+    "inputs/profiles.json": "331f2f2883c18273a25aabd73ac5a77c49182a5e01911323ef3023df97b3107d",
+    "inputs/queries.json": "e8b2e77d7dc77cdd8740dc09efd574845b63e2c353633fc77d021c13635fd29c",
+    "oracle/graph.json": "446ea1807f85016dadf110c95bebdb72e861df3472bfc1634b723f4430a5b3b1",
+    "oracle/labels.json": "5930b23920689d4dddf4baaad03feee1c9791780d9adb8564b786c7c6c8eecda",
+    "verify.py": "db6b94b6919288624169c37040e9e16a39f4fc3b2a80f277fd5a5fd22bbe0066"
+  },
+  "status": "frozen user-adjudicated fixture; no discovery candidate evaluated"
+}

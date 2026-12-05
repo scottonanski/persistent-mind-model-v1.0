@@ -1,0 +1,48 @@
+{
+  "byte_identical_inputs_and_graph": [
+    "inputs/catalogue.json",
+    "inputs/profiles.json",
+    "inputs/queries.json",
+    "oracle/graph.json"
+  ],
+  "candidate_discovery_run": false,
+  "changed_label_rows": [
+    "q-001",
+    "q-002",
+    "q-017",
+    "q-018"
+  ],
+  "changed_meaning_groups": [
+    "q-001",
+    "q-002",
+    "q-017",
+    "q-018"
+  ],
+  "dependent_zero_overlap_check_removals": {
+    "q-001": 1,
+    "q-002": 1
+  },
+  "human_adjudication_sha256": "ef4e782dc445ced31bb70acd4c15ba7b925294ad3bfb1e938a17e1616b67aedb",
+  "negative_copy_checks_rejected": [
+    "changed frozen bytes",
+    "ambiguous status with only one meaning"
+  ],
+  "production_code_changed_by_this_revision": false,
+  "unchanged_label_rows": 32,
+  "v1_manifest_sha256": "344a53d53e7272bdb8c380e697b72c226071c3bc8989b5a7907c406fa7b30ab0",
+  "v2_manifest_sha256": "6bd40e2e68e020e252a36c722a1f43c1af10e616838da56097f9d6e864cf01a1",
+  "v2_verification": {
+    "calibration_queries": 3,
+    "candidate_discovery_run": false,
+    "checked": "frozen bytes, structural references, declared literal-word disjointness and fixture controls",
+    "concept_handles": 48,
+    "corpus_id": "pmm-catalogue-discovery-v2",
+    "definition_versions": 52,
+    "evaluation_queries": 33,
+    "fixture_graph_controls": 3,
+    "queries": 36,
+    "semantic_label_review": "four meaning-group labels human-adjudicated; other labels remain assistant-authored",
+    "zero_overlap_pairs": 9,
+    "zero_overlap_queries": 9
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "mechanism_id": "bm25-reference-v1",
+ "role": "reference only; never eligible as PMM's semantic mechanism",
+ "tokenizer": "Unicode casefold, runs of [^\\W_]+, no stop words, no stemming",
+ "k1": 1.2,
+ "b": 0.75,
+ "idf": "log(1 + (N - df + 0.5)/(df + 0.5)) over the eligible profile",
+ "min_score": 0.0,
+ "tie_break": "catalogue order",
+ "search_mode": "exact",
+ "temporal_use": "none"
+}

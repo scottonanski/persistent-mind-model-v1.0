@@ -1,0 +1,30 @@
+{
+  "review": "Fresh-context model review of inputs only. Human adjudication pending.",
+  "cases": [
+    {
+      "id": "a-001",
+      "alternatives": [
+        "c_b4e2f106@1",
+        "c_73fd0e22@1",
+        "c_ae8fc613@1",
+        "c_387d160b@1"
+      ],
+      "marginal": [],
+      "rationale": "The query does not say what kind of seal or why the check matters. Pressure gasket, document stamp, package closure and decorative emblem all fit. k=5 accommodates the fourth reading identified in blind review."
+    },
+    {
+      "id": "a-002",
+      "alternatives": [
+        "c_6bd91e80@1",
+        "c_a721c4e9@1",
+        "c_c3a8f470@1",
+        "c_efcb4a37@1"
+      ],
+      "marginal": [
+        "c_518c049a@1",
+        "c_0c69b357@1"
+      ],
+      "rationale": "Authentication, music, entry and record uniqueness support a check before work proceeds. Diagram and keyboard readings are possible referents, but the available definitions describe placement and replacement rather than checking. Report these separately for adjudication."
+    }
+  ]
+}

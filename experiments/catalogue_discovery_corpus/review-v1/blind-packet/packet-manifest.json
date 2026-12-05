@@ -1,0 +1,19 @@
+{
+  "excluded": [
+    "existing labels",
+    "source thoughts",
+    "graph control expected outputs",
+    "tags and splits",
+    "source corpus README",
+    "generator",
+    "prior conversation"
+  ],
+  "isolation": "fresh-context instructions and restricted supplied packet; not a filesystem access-control boundary",
+  "packet_files": {
+    "INSTRUCTIONS.md": "c72ebbf9566d8cf1abd9df803334e30afc6a2a1f832f088386690fe1462aa91e",
+    "catalogue.json": "5446cb7317a3a2200d2357deacaa448a25f9e0f189a49bea1cbab0edaced24ca",
+    "profiles.json": "331f2f2883c18273a25aabd73ac5a77c49182a5e01911323ef3023df97b3107d",
+    "queries.json": "e8b2e77d7dc77cdd8740dc09efd574845b63e2c353633fc77d021c13635fd29c",
+    "relationships.json": "36c691795dc7af449f218b0c8e15b47882514d580d521a0311a21349967bad69"
+  }
+}

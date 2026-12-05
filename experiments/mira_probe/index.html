@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mira speech-control probe</title>
+  <script type="importmap">
+    {"imports":{"@nuancelabs/js-sdk":"https://esm.sh/@nuancelabs/js-sdk@0.40.0"}}
+  </script>
+  <style>
+    body { font: 16px/1.5 system-ui; max-width: 48rem; margin: 2rem auto; padding: 0 1rem; }
+    label { display: block; margin-block: .4rem; }
+    button, input, select { font: inherit; }
+    video { display: block; width: min(100%, 420px); background: #202020; margin-block: 1rem; }
+    pre { white-space: pre-wrap; max-height: 16rem; overflow: auto; }
+    input[type=number] { width: 8rem; }
+  </style>
+</head>
+<body>
+  <h1>Mira speech-control probe</h1>
+  <button id="usage">Read organization usage</button>
+  <pre id="allowance"></pre>
+  <form id="setup">
+    <label><input id="mira" type="checkbox" required> Mira is available in the developer Playground</label>
+    <label>Verified seconds per credit <input id="rate" type="number" min="1" required></label>
+    <label>Source of credit rate <input id="source" required></label>
+    <label>Session limit in seconds <input id="seconds" type="number" min="60" max="300" value="180" required></label>
+    <label>Route <select id="route"><option>A</option><option disabled>B</option><option disabled>C</option></select></label>
+    <button id="start">Start route</button>
+  </form>
+  <p id="status" role="status">Read usage before starting.</p>
+  <video id="mira-video" autoplay playsinline muted></video>
+  <audio id="mira-audio" autoplay></audio>
+  <button id="release" disabled>Release floor (route A)</button>
+  <button id="end" disabled>Close session and read usage</button>
+  <pre id="events"></pre>
+  <section id="review" hidden>
+    <h2>Review received audio</h2>
+    <p>Left channel is the tester. Right channel is Mira. Enter timestamps in seconds from this recording.</p>
+    <audio id="recording" controls></audio>
+    <a id="download">Download recording</a>
+    <form id="annotation">
+      <label>Turn ID <input id="turn" required></label>
+      <label>End of user speech <input id="userEnd" type="number" min="0" step=".001" required></label>
+      <label>First audible avatar speech <input id="firstSpeech" type="number" min="0" step=".001"></label>
+      <label>First substantive speech <input id="substantive" type="number" min="0" step=".001"></label>
+      <label>Filler onset <input id="fillerOnset" type="number" min="0" step=".001"></label>
+      <label>Filler words <input id="filler"></label>
+      <label>Audible answer or absence reason <input id="heard" required></label>
+      <label>Completion reason <input id="completion" required></label>
+      <button>Save turn review</button>
+    </form>
+    <form id="decision">
+      <label>Route outcome <select id="outcome"><option value="inconclusive">Inconclusive</option><option value="fail">Control failure</option><option value="pass">Pass</option></select></label>
+      <label>Decisive evidence <input id="evidence" required></label>
+      <button>Save route outcome</button>
+    </form>
+  </section>
+  <script type="module" src="/page.mjs"></script>
+</body>
+</html>

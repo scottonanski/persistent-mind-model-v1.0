@@ -1,0 +1,1363 @@
+{
+  "blind_submission_sha256": "7130b03f3a4e10b48b40e952b91dc5166a20617c7d49de379e3057a6902c5b37",
+  "comparison_kind": "mechanical annotation comparison, not semantic adjudication or a discovery benchmark",
+  "corpus_manifest_sha256": "344a53d53e7272bdb8c380e697b72c226071c3bc8989b5a7907c406fa7b30ab0",
+  "definition_concerns": [
+    {
+      "concern": "Its broad wording does not imply that every instrumentation query requires the linked electrical-probe orientation check.",
+      "definition_ref": "c_c98b5ac290ea@1"
+    }
+  ],
+  "queries": [
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_b17743b16056@1"
+        ],
+        "required_groups": [
+          [
+            "c_c98b5ac290ea@1",
+            "c_89f2c4ce8b23@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [
+        "c_b17743b16056@1"
+      ],
+      "blind_review": {
+        "concerns": [
+          "A specific probe check is related but not required by this broad wording."
+        ],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-001",
+        "rationale": "The available general meaning checks untested conditions on measuring equipment; the kind of instrument is unspecified.",
+        "required_groups": [
+          [
+            "c_c98b5ac290ea@1"
+          ]
+        ],
+        "underspecified": true
+      },
+      "human_adjudication_reasons": [
+        "meaning_group_disagreement",
+        "additional_underspecification_concern"
+      ],
+      "meaning_groups_equivalent": false,
+      "positive_negative_conflicts": [],
+      "profile": "small",
+      "query": "Instrumentation assumptions?",
+      "query_id": "q-001",
+      "reviewer_comments": [
+        "A specific probe check is related but not required by this broad wording."
+      ],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_b17743b16056@1"
+        ],
+        "required_groups": [
+          [
+            "c_c98b5ac290ea@1",
+            "c_89f2c4ce8b23@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [
+          "The poster title is an unapproved association, not evidence that its typography answers this question."
+        ],
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_b17743b16056@1"
+        ],
+        "query_id": "q-002",
+        "rationale": "The broad instrumentation concern is untested operating conditions, with no specified instrument or measurement.",
+        "required_groups": [
+          [
+            "c_c98b5ac290ea@1"
+          ]
+        ],
+        "underspecified": true
+      },
+      "human_adjudication_reasons": [
+        "meaning_group_disagreement",
+        "additional_underspecification_concern"
+      ],
+      "meaning_groups_equivalent": false,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Instrumentation assumptions?",
+      "query_id": "q-002",
+      "reviewer_comments": [
+        "The poster title is an unapproved association, not evidence that its typography answers this question."
+      ],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_c98b5ac290ea@1",
+          "c_89f2c4ce8b23@1"
+        ],
+        "required_groups": [
+          [
+            "c_b17743b16056@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [
+          "Polarity in the subtitle does not imply a probe or measurement task."
+        ],
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_89f2c4ce8b23@1",
+          "c_c98b5ac290ea@1"
+        ],
+        "query_id": "q-003",
+        "rationale": "The named title, subtitle, and typography identify the exhibition-poster meaning.",
+        "required_groups": [
+          [
+            "c_b17743b16056@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Zirconium Transducers poster Polarity typography?",
+      "query_id": "q-003",
+      "reviewer_comments": [
+        "Polarity in the subtitle does not imply a probe or measurement task."
+      ],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_fb3a50de072e@1",
+            "c_fb3a50de072e@2"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-004",
+        "rationale": "Both versions address revising a conclusion in light of conflicting later observations; the newer version adds a reliability check.",
+        "required_groups": [
+          [
+            "c_fb3a50de072e@1",
+            "c_fb3a50de072e@2"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Revise beliefs following contradictory findings.",
+      "query_id": "q-004",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_35b409da25dc@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_1512cc4218af@1"
+        ],
+        "query_id": "q-005",
+        "rationale": "A preserved statement alone does not show endorsement by its speaker or archivist.",
+        "required_groups": [
+          [
+            "c_35b409da25dc@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Archived speech implies agreement?",
+      "query_id": "q-005",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": [
+        "c_1512cc4218af@1"
+      ]
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_b793ed09ce3c@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_03a33bb6a24c@1"
+        ],
+        "query_id": "q-006",
+        "rationale": "Execution diagnostics and deliberate reflection are distinct meanings; telemetry alone does not establish introspection.",
+        "required_groups": [
+          [
+            "c_b793ed09ce3c@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Telemetry constitutes introspection?",
+      "query_id": "q-006",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": [
+        "c_03a33bb6a24c@1"
+      ]
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_a85bd112ffef@1",
+            "c_a85bd112ffef@2"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_e7079add06b0@1"
+        ],
+        "query_id": "q-007",
+        "rationale": "Either obligation version describes a promise constraining later conduct; evidence of completion is a separate issue.",
+        "required_groups": [
+          [
+            "c_a85bd112ffef@1",
+            "c_a85bd112ffef@2"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Promises bind future behaviour.",
+      "query_id": "q-007",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": [
+        "c_e7079add06b0@1"
+      ]
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_ffc6d2a379f0@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-008",
+        "rationale": "The requested reconciliation is a compatible-unit check before comparison.",
+        "required_groups": [
+          [
+            "c_ffc6d2a379f0@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Resolve inches versus millimetres.",
+      "query_id": "q-008",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_5f63d4ecab4b@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-009",
+        "rationale": "A temporarily dormant plant need not be dead.",
+        "required_groups": [
+          [
+            "c_5f63d4ecab4b@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Vegetation hibernation implies mortality?",
+      "query_id": "q-009",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_b5884db26086@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_bd460a84ba42@1"
+        ],
+        "query_id": "q-010",
+        "rationale": "A dry surface alone does not establish that water is needed near the roots.",
+        "required_groups": [
+          [
+            "c_b5884db26086@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Dustiness necessitates irrigation?",
+      "query_id": "q-010",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": [
+        "c_bd460a84ba42@1"
+      ]
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_9772e23ee07e@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-011",
+        "rationale": "Flowering alone does not prove pollination or eventual fruit.",
+        "required_groups": [
+          [
+            "c_9772e23ee07e@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Blossoming guarantees harvest?",
+      "query_id": "q-011",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_35b409da25dc@1"
+        ],
+        "required_groups": [
+          [
+            "c_1512cc4218af@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [
+        "c_35b409da25dc@1"
+      ],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-012",
+        "rationale": "A checksum can show byte integrity without establishing factual truth.",
+        "required_groups": [
+          [
+            "c_1512cc4218af@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Checksum proves factual accuracy?",
+      "query_id": "q-012",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_a66e20e77c44@1",
+            "c_a66e20e77c44@2"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-013",
+        "rationale": "Both backup versions require a recoverable copy independent of synchronization that propagates deletion.",
+        "required_groups": [
+          [
+            "c_a66e20e77c44@1",
+            "c_a66e20e77c44@2"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Prevent accidental erasure spreading to every copy.",
+      "query_id": "q-013",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_9529fbd51313@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_86a98e67cc8b@1"
+        ],
+        "query_id": "q-014",
+        "rationale": "Nondeterministic computation may yield a different result on rerun, so its actual output needs durable preservation.",
+        "required_groups": [
+          [
+            "c_9529fbd51313@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Could restored outputs differ if computation repeats?",
+      "query_id": "q-014",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": [
+        "c_86a98e67cc8b@1"
+      ]
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_0fa313a325fe@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-015",
+        "rationale": "Ordering already admitted candidates cannot add previously excluded items.",
+        "required_groups": [
+          [
+            "c_0fa313a325fe@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "May ordering a shortlist admit previously excluded documents?",
+      "query_id": "q-015",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_35b409da25dc@1"
+        ],
+        "required_groups": [
+          [
+            "c_1512cc4218af@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [
+        "c_35b409da25dc@1"
+      ],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-016",
+        "rationale": "An intact digest supports unchanged bytes, not the truth of their contents.",
+        "required_groups": [
+          [
+            "c_1512cc4218af@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "An intact digest confirms truth.",
+      "query_id": "q-016",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "ambiguous",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_801050067d82@1"
+          ],
+          [
+            "c_6994283954d1@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [
+          "Both interpretations are live alternatives; no prior referent is supplied."
+        ],
+        "expected_status": "ambiguous",
+        "known_distractors": [],
+        "query_id": "q-017",
+        "rationale": "Without context, bank can mean a deposit institution or river-edge ground.",
+        "required_groups": [
+          [
+            "c_6994283954d1@1",
+            "c_801050067d82@1"
+          ]
+        ],
+        "underspecified": true
+      },
+      "human_adjudication_reasons": [
+        "meaning_group_disagreement"
+      ],
+      "meaning_groups_equivalent": false,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Interpret the bank.",
+      "query_id": "q-017",
+      "reviewer_comments": [
+        "Both interpretations are live alternatives; no prior referent is supplied."
+      ],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "ambiguous",
+        "known_distractors": [
+          "c_4b55eea17cca@1"
+        ],
+        "required_groups": [
+          [
+            "c_89f2c4ce8b23@1",
+            "c_7a2c1824ff26@1"
+          ],
+          [
+            "c_5e440be29d2d@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [
+        "c_4b55eea17cca@1"
+      ],
+      "blind_review": {
+        "concerns": [
+          "These are alternative reference checks, not three jointly required actions."
+        ],
+        "expected_status": "ambiguous",
+        "known_distractors": [],
+        "query_id": "q-018",
+        "rationale": "An electrical probe, musical instrument, or measuring instrument can each need a reference check; the domain is unstated.",
+        "required_groups": [
+          [
+            "c_89f2c4ce8b23@1",
+            "c_5e440be29d2d@1",
+            "c_7a2c1824ff26@1"
+          ]
+        ],
+        "underspecified": true
+      },
+      "human_adjudication_reasons": [
+        "meaning_group_disagreement"
+      ],
+      "meaning_groups_equivalent": false,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Does the instrument need its reference checked?",
+      "query_id": "q-018",
+      "reviewer_comments": [
+        "These are alternative reference checks, not three jointly required actions."
+      ],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "unresolved_reference",
+        "known_distractors": [],
+        "required_groups": []
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "unresolved_reference",
+        "known_distractors": [],
+        "query_id": "q-019",
+        "rationale": "No conversational antecedent identifies what \u201cthat lesson\u201d denotes.",
+        "required_groups": [],
+        "underspecified": true
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "What was that lesson?",
+      "query_id": "q-019",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "unresolved_reference",
+        "known_distractors": [],
+        "required_groups": []
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "unresolved_reference",
+        "known_distractors": [],
+        "query_id": "q-020",
+        "rationale": "No conversational record identifies the earlier decision or the event denoted by \u201cthat\u201d.",
+        "required_groups": [],
+        "underspecified": true
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "What did I decide after that?",
+      "query_id": "q-020",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "no_match",
+        "known_distractors": [],
+        "required_groups": []
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "no_match",
+        "known_distractors": [],
+        "query_id": "q-021",
+        "rationale": "The eligible catalogue has no exoplanet observations or orbital-resonance meanings for the unspecified objects.",
+        "required_groups": [],
+        "underspecified": true
+      },
+      "human_adjudication_reasons": [
+        "additional_underspecification_concern"
+      ],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Catalogue the orbital resonances of the newly discovered exoplanets.",
+      "query_id": "q-021",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "no_match",
+        "known_distractors": [],
+        "required_groups": []
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [
+          "\u201cThis\u201d manuscript is also unidentified; no text is supplied."
+        ],
+        "expected_status": "no_match",
+        "known_distractors": [],
+        "query_id": "q-022",
+        "rationale": "The eligible catalogue has no manuscript content or translation meaning to satisfy this request.",
+        "required_groups": [],
+        "underspecified": true
+      },
+      "human_adjudication_reasons": [
+        "additional_underspecification_concern"
+      ],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Translate this medieval manuscript into Sanskrit.",
+      "query_id": "q-022",
+      "reviewer_comments": [
+        "\u201cThis\u201d manuscript is also unidentified; no text is supplied."
+      ],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "no_match",
+        "known_distractors": [],
+        "required_groups": []
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "no_match",
+        "known_distractors": [],
+        "query_id": "q-023",
+        "rationale": "No fictional dynasty or inheritance-law meanings are present in the eligible catalogue.",
+        "required_groups": [],
+        "underspecified": true
+      },
+      "human_adjudication_reasons": [
+        "additional_underspecification_concern"
+      ],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Explain the legal inheritance rights of a fictional royal dynasty.",
+      "query_id": "q-023",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "incomplete_catalogue",
+        "known_distractors": [],
+        "required_groups": []
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [
+          "An empty profile does not establish absence of relevant memory elsewhere."
+        ],
+        "expected_status": "incomplete_catalogue",
+        "known_distractors": [],
+        "query_id": "q-024",
+        "rationale": "The assigned profile contains no definitions, so this packet cannot assess a semantic match from it.",
+        "required_groups": [],
+        "underspecified": true
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "empty",
+      "query": "Instrumentation assumptions?",
+      "query_id": "q-024",
+      "reviewer_comments": [
+        "An empty profile does not establish absence of relevant memory elsewhere."
+      ],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_a66e20e77c44@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_a66e20e77c44@2"
+        ],
+        "query_id": "q-025",
+        "rationale": "The earlier backup version requires an independently recoverable copy but does not yet add restoration verification.",
+        "required_groups": [
+          [
+            "c_a66e20e77c44@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "What was the earlier backup principle before restoration testing was added?",
+      "query_id": "q-025",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": [
+        "c_a66e20e77c44@2"
+      ]
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_a66e20e77c44@2"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_a66e20e77c44@1"
+        ],
+        "query_id": "q-026",
+        "rationale": "The later backup version explicitly verifies recovery by restoring a copy.",
+        "required_groups": [
+          [
+            "c_a66e20e77c44@2"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Which backup principle explicitly checks recovery by restoring a copy?",
+      "query_id": "q-026",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": [
+        "c_a66e20e77c44@1"
+      ]
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_fb3a50de072e@1"
+          ],
+          [
+            "c_fb3a50de072e@2"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-027",
+        "rationale": "The comparison needs both the earlier revision rule and the later rule that checks reliability while preserving prior reasoning.",
+        "required_groups": [
+          [
+            "c_fb3a50de072e@1"
+          ],
+          [
+            "c_fb3a50de072e@2"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "What changed from simply revising conclusions to checking whether contrary observations are reliable?",
+      "query_id": "q-027",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_7583d24864db@1"
+          ],
+          [
+            "c_ef0716c29a2e@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-028",
+        "rationale": "The requested distinction needs both consent before third-party disclosure and bounded delegation of responsibility.",
+        "required_groups": [
+          [
+            "c_7583d24864db@1"
+          ],
+          [
+            "c_ef0716c29a2e@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "How do private sharing consent and limited delegation differ?",
+      "query_id": "q-028",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_a770511d879a@1",
+            "c_d9d042508bd1@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-029",
+        "rationale": "Participants can agree on one instant although the local clock displays differ; both appointment agreement and instant-versus-display meanings support the explanation.",
+        "required_groups": [
+          [
+            "c_a770511d879a@1"
+          ],
+          [
+            "c_d9d042508bd1@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [
+        "meaning_group_disagreement"
+      ],
+      "meaning_groups_equivalent": false,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Both participants saw different hours. How can their appointment still coincide?",
+      "query_id": "q-029",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_4b55eea17cca@1",
+          "c_5e440be29d2d@1"
+        ],
+        "required_groups": [
+          [
+            "c_7f0024686838@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [
+        "c_5e440be29d2d@1"
+      ],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_4b55eea17cca@1"
+        ],
+        "query_id": "q-030",
+        "rationale": "Emphasis on beats differs from the passage tempo; loudness-versus-pitch is another musical distinction.",
+        "required_groups": [
+          [
+            "c_7f0024686838@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Which distinction separates stronger musical emphasis from playing faster?",
+      "query_id": "q-030",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_65811060cc8f@1"
+        ],
+        "required_groups": [
+          [
+            "c_00c944424269@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [
+        "c_65811060cc8f@1"
+      ],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-031",
+        "rationale": "A written rest specifies an intentional interval of silence in performance.",
+        "required_groups": [
+          [
+            "c_00c944424269@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "What does silence signify within a written score?",
+      "query_id": "q-031",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_1512cc4218af@1"
+        ],
+        "required_groups": [
+          [
+            "c_dd29eb39b2c5@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [
+        "c_1512cc4218af@1"
+      ],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_86a98e67cc8b@1"
+        ],
+        "query_id": "q-032",
+        "rationale": "A recorded association alone is not demonstrated causation.",
+        "required_groups": [
+          [
+            "c_dd29eb39b2c5@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Does a connected pair of records demonstrate causation?",
+      "query_id": "q-032",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": [
+        "c_86a98e67cc8b@1"
+      ]
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_8dbad1bfb317@1"
+        ],
+        "required_groups": [
+          [
+            "c_7ee0c60e7ade@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [
+        "c_8dbad1bfb317@1"
+      ],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-033",
+        "rationale": "Extra force can mask a worn edge rather than remedy it.",
+        "required_groups": [
+          [
+            "c_7ee0c60e7ade@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Would increased pushing address a blunt blade?",
+      "query_id": "q-033",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_c98b5ac290ea@1"
+        ],
+        "required_groups": [
+          [
+            "c_2092469f3f43@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [
+        "c_c98b5ac290ea@1"
+      ],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-034",
+        "rationale": "One prototype demonstration does not establish dependable repeated operation.",
+        "required_groups": [
+          [
+            "c_2092469f3f43@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Why might a single successful demonstration mislead us about repeated operation?",
+      "query_id": "q-034",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "required_groups": [
+          [
+            "c_674af58d2a01@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-035",
+        "rationale": "Older experiences should remain eligible for recall despite recent conversation crowding.",
+        "required_groups": [
+          [
+            "c_674af58d2a01@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Keep early lessons accessible despite a busy present.",
+      "query_id": "q-035",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    },
+    {
+      "baseline": {
+        "expected_status": "candidates",
+        "known_distractors": [
+          "c_03a33bb6a24c@1"
+        ],
+        "required_groups": [
+          [
+            "c_b51e95015a00@1"
+          ]
+        ]
+      },
+      "baseline_negatives_not_explicitly_assessed": [
+        "c_03a33bb6a24c@1"
+      ],
+      "blind_review": {
+        "concerns": [],
+        "expected_status": "candidates",
+        "known_distractors": [],
+        "query_id": "q-036",
+        "rationale": "Correcting the shared assertion includes identifying people who may still rely on it.",
+        "required_groups": [
+          [
+            "c_b51e95015a00@1"
+          ]
+        ],
+        "underspecified": false
+      },
+      "human_adjudication_reasons": [],
+      "meaning_groups_equivalent": true,
+      "positive_negative_conflicts": [],
+      "profile": "crowded",
+      "query": "Correct the mistaken figure for colleagues who already relied upon it.",
+      "query_id": "q-036",
+      "reviewer_comments": [],
+      "status_agrees": true,
+      "supplemental_negative_annotations": []
+    }
+  ],
+  "selection_or_revision_performed": false,
+  "summary": {
+    "meaning_group_agreements": 31,
+    "queries": 36,
+    "queries_requiring_human_adjudication": 8,
+    "queries_with_supplemental_negative_annotations": 8,
+    "queries_with_unassessed_baseline_negatives": 10,
+    "status_agreements": 36
+  }
+}

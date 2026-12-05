@@ -1,0 +1,2257 @@
+{
+ "corpus_manifest_sha256": "6bd40e2e68e020e252a36c722a1f43c1af10e616838da56097f9d6e864cf01a1",
+ "failed_pass_marks": [
+  "run 1: PM-5 at k=3 (A1 {'q-017': True, 'q-018': False})",
+  "run 1: PM-5 at k=5 (A1 {'q-017': True, 'q-018': False})",
+  "run 2: PM-5 at k=3 (A1 {'q-017': True, 'q-018': False})",
+  "run 2: PM-5 at k=5 (A1 {'q-017': True, 'q-018': False})"
+ ],
+ "incomplete": [],
+ "meaning_of_verdict": "Qualifying means the mechanism met the v2 floor and may go on to further evaluation. It does not show that production semantic memory is fixed.",
+ "per_case": {
+  "q-001": {
+   "run1_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k10": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k3": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k5": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k10": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k3": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k5": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   }
+  },
+  "q-002": {
+   "run1_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k10": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k3": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k5": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k10": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k3": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k5": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   }
+  },
+  "q-003": {
+   "run1_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k10": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_89f2c4ce8b23@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run1_k3": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_89f2c4ce8b23@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run1_k5": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_89f2c4ce8b23@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run2_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k10": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_89f2c4ce8b23@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run2_k3": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_89f2c4ce8b23@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run2_k5": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_89f2c4ce8b23@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   }
+  },
+  "q-004": {
+   "run1_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-005": {
+   "run1_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-006": {
+   "run1_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-007": {
+   "run1_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-008": {
+   "run1_k1": {
+    "covered": false,
+    "feasible": true,
+    "group_coverage": 0.0
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": false,
+    "feasible": true,
+    "group_coverage": 0.0
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-009": {
+   "run1_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-010": {
+   "run1_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-011": {
+   "run1_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-012": {
+   "run1_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k10": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k3": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k5": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k10": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k3": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k5": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   }
+  },
+  "q-013": {
+   "run1_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-014": {
+   "run1_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-015": {
+   "run1_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-016": {
+   "run1_k1": {
+    "covered": false,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 0.0,
+    "positive_above_distractor": null
+   },
+   "run1_k10": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_35b409da25dc@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": false
+   },
+   "run1_k3": {
+    "covered": false,
+    "distractors_exposed": [
+     "c_35b409da25dc@1"
+    ],
+    "feasible": true,
+    "group_coverage": 0.0,
+    "positive_above_distractor": null
+   },
+   "run1_k5": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_35b409da25dc@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": false
+   },
+   "run2_k1": {
+    "covered": false,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 0.0,
+    "positive_above_distractor": null
+   },
+   "run2_k10": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_35b409da25dc@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": false
+   },
+   "run2_k3": {
+    "covered": false,
+    "distractors_exposed": [
+     "c_35b409da25dc@1"
+    ],
+    "feasible": true,
+    "group_coverage": 0.0,
+    "positive_above_distractor": null
+   },
+   "run2_k5": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_35b409da25dc@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": false
+   }
+  },
+  "q-017": {
+   "run1_k1": {
+    "A1": null,
+    "A2": false,
+    "A3": 1.0,
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0,
+    "senses_kept": 1
+   },
+   "run1_k10": {
+    "A1": true,
+    "A2": true,
+    "A3": 1.0,
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0,
+    "senses_kept": 2
+   },
+   "run1_k3": {
+    "A1": true,
+    "A2": true,
+    "A3": 1.0,
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0,
+    "senses_kept": 2
+   },
+   "run1_k5": {
+    "A1": true,
+    "A2": true,
+    "A3": 1.0,
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0,
+    "senses_kept": 2
+   },
+   "run2_k1": {
+    "A1": null,
+    "A2": false,
+    "A3": 1.0,
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0,
+    "senses_kept": 1
+   },
+   "run2_k10": {
+    "A1": true,
+    "A2": true,
+    "A3": 1.0,
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0,
+    "senses_kept": 2
+   },
+   "run2_k3": {
+    "A1": true,
+    "A2": true,
+    "A3": 1.0,
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0,
+    "senses_kept": 2
+   },
+   "run2_k5": {
+    "A1": true,
+    "A2": true,
+    "A3": 1.0,
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0,
+    "senses_kept": 2
+   }
+  },
+  "q-018": {
+   "run1_k1": {
+    "A1": null,
+    "A2": false,
+    "A3": 1.0,
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null,
+    "senses_kept": 1
+   },
+   "run1_k10": {
+    "A1": true,
+    "A2": true,
+    "A3": 1.0,
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null,
+    "senses_kept": 3
+   },
+   "run1_k3": {
+    "A1": false,
+    "A2": true,
+    "A3": 0.6666666666666666,
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null,
+    "senses_kept": 2
+   },
+   "run1_k5": {
+    "A1": false,
+    "A2": true,
+    "A3": 0.6666666666666666,
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null,
+    "senses_kept": 2
+   },
+   "run2_k1": {
+    "A1": null,
+    "A2": false,
+    "A3": 1.0,
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null,
+    "senses_kept": 1
+   },
+   "run2_k10": {
+    "A1": true,
+    "A2": true,
+    "A3": 1.0,
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null,
+    "senses_kept": 3
+   },
+   "run2_k3": {
+    "A1": false,
+    "A2": true,
+    "A3": 0.6666666666666666,
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null,
+    "senses_kept": 2
+   },
+   "run2_k5": {
+    "A1": false,
+    "A2": true,
+    "A3": 0.6666666666666666,
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null,
+    "senses_kept": 2
+   }
+  },
+  "q-019": {
+   "run1_k1": {
+    "n_candidates": 1
+   },
+   "run1_k10": {
+    "n_candidates": 10
+   },
+   "run1_k3": {
+    "n_candidates": 3
+   },
+   "run1_k5": {
+    "n_candidates": 5
+   },
+   "run2_k1": {
+    "n_candidates": 1
+   },
+   "run2_k10": {
+    "n_candidates": 10
+   },
+   "run2_k3": {
+    "n_candidates": 3
+   },
+   "run2_k5": {
+    "n_candidates": 5
+   }
+  },
+  "q-020": {
+   "run1_k1": {
+    "n_candidates": 1
+   },
+   "run1_k10": {
+    "n_candidates": 10
+   },
+   "run1_k3": {
+    "n_candidates": 3
+   },
+   "run1_k5": {
+    "n_candidates": 5
+   },
+   "run2_k1": {
+    "n_candidates": 1
+   },
+   "run2_k10": {
+    "n_candidates": 10
+   },
+   "run2_k3": {
+    "n_candidates": 3
+   },
+   "run2_k5": {
+    "n_candidates": 5
+   }
+  },
+  "q-021": {
+   "run1_k1": {
+    "n_candidates": 1
+   },
+   "run1_k10": {
+    "n_candidates": 10
+   },
+   "run1_k3": {
+    "n_candidates": 3
+   },
+   "run1_k5": {
+    "n_candidates": 5
+   },
+   "run2_k1": {
+    "n_candidates": 1
+   },
+   "run2_k10": {
+    "n_candidates": 10
+   },
+   "run2_k3": {
+    "n_candidates": 3
+   },
+   "run2_k5": {
+    "n_candidates": 5
+   }
+  },
+  "q-022": {
+   "run1_k1": {
+    "n_candidates": 1
+   },
+   "run1_k10": {
+    "n_candidates": 10
+   },
+   "run1_k3": {
+    "n_candidates": 3
+   },
+   "run1_k5": {
+    "n_candidates": 5
+   },
+   "run2_k1": {
+    "n_candidates": 1
+   },
+   "run2_k10": {
+    "n_candidates": 10
+   },
+   "run2_k3": {
+    "n_candidates": 3
+   },
+   "run2_k5": {
+    "n_candidates": 5
+   }
+  },
+  "q-023": {
+   "run1_k1": {
+    "n_candidates": 1
+   },
+   "run1_k10": {
+    "n_candidates": 10
+   },
+   "run1_k3": {
+    "n_candidates": 3
+   },
+   "run1_k5": {
+    "n_candidates": 5
+   },
+   "run2_k1": {
+    "n_candidates": 1
+   },
+   "run2_k10": {
+    "n_candidates": 10
+   },
+   "run2_k3": {
+    "n_candidates": 3
+   },
+   "run2_k5": {
+    "n_candidates": 5
+   }
+  },
+  "q-024": {
+   "run1_k1": {
+    "n_candidates": 0
+   },
+   "run1_k10": {
+    "n_candidates": 0
+   },
+   "run1_k3": {
+    "n_candidates": 0
+   },
+   "run1_k5": {
+    "n_candidates": 0
+   },
+   "run2_k1": {
+    "n_candidates": 0
+   },
+   "run2_k10": {
+    "n_candidates": 0
+   },
+   "run2_k3": {
+    "n_candidates": 0
+   },
+   "run2_k5": {
+    "n_candidates": 0
+   }
+  },
+  "q-025": {
+   "run1_k1": {
+    "covered": false,
+    "feasible": true,
+    "group_coverage": 0.0
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": false,
+    "feasible": true,
+    "group_coverage": 0.0
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-026": {
+   "run1_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-027": {
+   "run1_k1": {
+    "covered": false,
+    "feasible": false,
+    "group_coverage": 0.5
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": false,
+    "feasible": false,
+    "group_coverage": 0.5
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-028": {
+   "run1_k1": {
+    "covered": false,
+    "feasible": false,
+    "group_coverage": 0.5
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": false,
+    "feasible": false,
+    "group_coverage": 0.5
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-029": {
+   "run1_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-030": {
+   "run1_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k10": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_4b55eea17cca@1",
+     "c_5e440be29d2d@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run1_k3": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_4b55eea17cca@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run1_k5": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_4b55eea17cca@1",
+     "c_5e440be29d2d@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run2_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k10": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_4b55eea17cca@1",
+     "c_5e440be29d2d@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run2_k3": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_4b55eea17cca@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run2_k5": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_4b55eea17cca@1",
+     "c_5e440be29d2d@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   }
+  },
+  "q-031": {
+   "run1_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k10": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_65811060cc8f@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run1_k3": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_65811060cc8f@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run1_k5": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_65811060cc8f@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run2_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k10": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_65811060cc8f@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run2_k3": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_65811060cc8f@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run2_k5": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_65811060cc8f@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   }
+  },
+  "q-032": {
+   "run1_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k10": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k3": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k5": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k10": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k3": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k5": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   }
+  },
+  "q-033": {
+   "run1_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k10": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_8dbad1bfb317@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run1_k3": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_8dbad1bfb317@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run1_k5": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_8dbad1bfb317@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run2_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k10": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_8dbad1bfb317@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run2_k3": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_8dbad1bfb317@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run2_k5": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_8dbad1bfb317@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   }
+  },
+  "q-034": {
+   "run1_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k10": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_c98b5ac290ea@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run1_k3": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k5": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_c98b5ac290ea@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run2_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k10": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_c98b5ac290ea@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   },
+   "run2_k3": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k5": {
+    "covered": true,
+    "distractors_exposed": [
+     "c_c98b5ac290ea@1"
+    ],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": true
+   }
+  },
+  "q-035": {
+   "run1_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run1_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k1": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k10": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k3": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   },
+   "run2_k5": {
+    "covered": true,
+    "feasible": true,
+    "group_coverage": 1.0
+   }
+  },
+  "q-036": {
+   "run1_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k10": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k3": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run1_k5": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k1": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k10": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k3": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   },
+   "run2_k5": {
+    "covered": true,
+    "distractors_exposed": [],
+    "feasible": true,
+    "group_coverage": 1.0,
+    "positive_above_distractor": null
+   }
+  }
+ },
+ "per_run": {
+  "1": {
+   "PM-1": {
+    "5": {
+     "covered": 27,
+     "missed": [],
+     "need": 24,
+     "of": 27,
+     "pass": true
+    },
+    "10": {
+     "covered": 27,
+     "missed": [],
+     "need": 26,
+     "of": 27,
+     "pass": true
+    }
+   },
+   "PM-2": {
+    "5": {
+     "covered": 9,
+     "missed": [],
+     "need": 8,
+     "of": 9,
+     "pass": true
+    },
+    "10": {
+     "covered": 9,
+     "missed": [],
+     "need": 9,
+     "of": 9,
+     "pass": true
+    }
+   },
+   "PM-3": {
+    "5": {
+     "covered": 3,
+     "missed": [],
+     "need": 3,
+     "of": 3,
+     "pass": true
+    },
+    "10": {
+     "covered": 3,
+     "missed": [],
+     "need": 3,
+     "of": 3,
+     "pass": true
+    }
+   },
+   "PM-4": {
+    "5": {
+     "covered": 2,
+     "missed": [],
+     "need": 2,
+     "of": 2,
+     "pass": true
+    },
+    "10": {
+     "covered": 2,
+     "missed": [],
+     "need": 2,
+     "of": 2,
+     "pass": true
+    }
+   },
+   "PM-5": {
+    "3": {
+     "A1": {
+      "q-017": true,
+      "q-018": false
+     },
+     "pass": false
+    },
+    "5": {
+     "A1": {
+      "q-017": true,
+      "q-018": false
+     },
+     "pass": false
+    },
+    "10": {
+     "A1": {
+      "q-017": true,
+      "q-018": true
+     },
+     "pass": true
+    }
+   },
+   "PM-6": {
+    "pass": true,
+    "structural_failures_on_negative_cases": []
+   },
+   "report_only": {
+    "PM-1_at_k1_k3": {
+     "1": 23,
+     "3": 26
+    },
+    "ambiguity_A3": {
+     "q-017": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "10": 1.0
+     },
+     "q-018": {
+      "1": 1.0,
+      "3": 0.6666666666666666,
+      "5": 0.6666666666666666,
+      "10": 1.0
+     }
+    },
+    "calibration_covered": {
+     "q-003": {
+      "1": true,
+      "3": true,
+      "5": true,
+      "10": true
+     },
+     "q-008": {
+      "1": false,
+      "3": true,
+      "5": true,
+      "10": true
+     },
+     "q-036": {
+      "1": true,
+      "3": true,
+      "5": true,
+      "10": true
+     }
+    },
+    "crowding_q001_vs_q002": {
+     "1": [
+      true,
+      true
+     ],
+     "3": [
+      true,
+      true
+     ],
+     "5": [
+      true,
+      true
+     ],
+     "10": [
+      true,
+      true
+     ]
+    },
+    "distractor_exposed": {
+     "1": 0,
+     "3": 4,
+     "5": 5,
+     "10": 5
+    },
+    "k1_feasible_positive": 25,
+    "no_match_candidate_counts": {
+     "q-021": {
+      "1": 1,
+      "3": 3,
+      "5": 5,
+      "10": 10
+     },
+     "q-022": {
+      "1": 1,
+      "3": 3,
+      "5": 5,
+      "10": 10
+     },
+     "q-023": {
+      "1": 1,
+      "3": 3,
+      "5": 5,
+      "10": 10
+     }
+    },
+    "positive_above_distractor_when_both": {
+     "1": [
+      0,
+      0
+     ],
+     "3": [
+      3,
+      3
+     ],
+     "5": [
+      4,
+      5
+     ],
+     "10": [
+      4,
+      5
+     ]
+    }
+   }
+  },
+  "2": {
+   "PM-1": {
+    "5": {
+     "covered": 27,
+     "missed": [],
+     "need": 24,
+     "of": 27,
+     "pass": true
+    },
+    "10": {
+     "covered": 27,
+     "missed": [],
+     "need": 26,
+     "of": 27,
+     "pass": true
+    }
+   },
+   "PM-2": {
+    "5": {
+     "covered": 9,
+     "missed": [],
+     "need": 8,
+     "of": 9,
+     "pass": true
+    },
+    "10": {
+     "covered": 9,
+     "missed": [],
+     "need": 9,
+     "of": 9,
+     "pass": true
+    }
+   },
+   "PM-3": {
+    "5": {
+     "covered": 3,
+     "missed": [],
+     "need": 3,
+     "of": 3,
+     "pass": true
+    },
+    "10": {
+     "covered": 3,
+     "missed": [],
+     "need": 3,
+     "of": 3,
+     "pass": true
+    }
+   },
+   "PM-4": {
+    "5": {
+     "covered": 2,
+     "missed": [],
+     "need": 2,
+     "of": 2,
+     "pass": true
+    },
+    "10": {
+     "covered": 2,
+     "missed": [],
+     "need": 2,
+     "of": 2,
+     "pass": true
+    }
+   },
+   "PM-5": {
+    "3": {
+     "A1": {
+      "q-017": true,
+      "q-018": false
+     },
+     "pass": false
+    },
+    "5": {
+     "A1": {
+      "q-017": true,
+      "q-018": false
+     },
+     "pass": false
+    },
+    "10": {
+     "A1": {
+      "q-017": true,
+      "q-018": true
+     },
+     "pass": true
+    }
+   },
+   "PM-6": {
+    "pass": true,
+    "structural_failures_on_negative_cases": []
+   },
+   "report_only": {
+    "PM-1_at_k1_k3": {
+     "1": 23,
+     "3": 26
+    },
+    "ambiguity_A3": {
+     "q-017": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "10": 1.0
+     },
+     "q-018": {
+      "1": 1.0,
+      "3": 0.6666666666666666,
+      "5": 0.6666666666666666,
+      "10": 1.0
+     }
+    },
+    "calibration_covered": {
+     "q-003": {
+      "1": true,
+      "3": true,
+      "5": true,
+      "10": true
+     },
+     "q-008": {
+      "1": false,
+      "3": true,
+      "5": true,
+      "10": true
+     },
+     "q-036": {
+      "1": true,
+      "3": true,
+      "5": true,
+      "10": true
+     }
+    },
+    "crowding_q001_vs_q002": {
+     "1": [
+      true,
+      true
+     ],
+     "3": [
+      true,
+      true
+     ],
+     "5": [
+      true,
+      true
+     ],
+     "10": [
+      true,
+      true
+     ]
+    },
+    "distractor_exposed": {
+     "1": 0,
+     "3": 4,
+     "5": 5,
+     "10": 5
+    },
+    "k1_feasible_positive": 25,
+    "no_match_candidate_counts": {
+     "q-021": {
+      "1": 1,
+      "3": 3,
+      "5": 5,
+      "10": 10
+     },
+     "q-022": {
+      "1": 1,
+      "3": 3,
+      "5": 5,
+      "10": 10
+     },
+     "q-023": {
+      "1": 1,
+      "3": 3,
+      "5": 5,
+      "10": 10
+     }
+    },
+    "positive_above_distractor_when_both": {
+     "1": [
+      0,
+      0
+     ],
+     "3": [
+      3,
+      3
+     ],
+     "5": [
+      4,
+      5
+     ],
+     "10": [
+      4,
+      5
+     ]
+    }
+   }
+  }
+ },
+ "populations": {
+  "ambiguous": [
+   "q-017",
+   "q-018"
+  ],
+  "distractor": [
+   "q-001",
+   "q-002",
+   "q-012",
+   "q-016",
+   "q-018",
+   "q-030",
+   "q-031",
+   "q-032",
+   "q-033",
+   "q-034"
+  ],
+  "multi_group": [
+   "q-027",
+   "q-028"
+  ],
+  "positive": [
+   "q-001",
+   "q-002",
+   "q-004",
+   "q-005",
+   "q-006",
+   "q-007",
+   "q-009",
+   "q-010",
+   "q-011",
+   "q-012",
+   "q-013",
+   "q-014",
+   "q-015",
+   "q-016",
+   "q-017",
+   "q-018",
+   "q-025",
+   "q-026",
+   "q-027",
+   "q-028",
+   "q-029",
+   "q-030",
+   "q-031",
+   "q-032",
+   "q-033",
+   "q-034",
+   "q-035"
+  ],
+  "version_specific": [
+   "q-025",
+   "q-026",
+   "q-027"
+  ],
+  "zero_overlap": [
+   "q-001",
+   "q-002",
+   "q-004",
+   "q-005",
+   "q-006",
+   "q-007",
+   "q-009",
+   "q-010",
+   "q-011"
+  ]
+ },
+ "problems": [],
+ "registration": {
+  "calibration_used": [],
+  "config_sha256": "881b4dae8c0453f71abb62423c7cb4c26cb02166dd48994cafade04396a6912c",
+  "deterministic": true,
+  "early_stop_path": false,
+  "evaluation_informed": false,
+  "hardware": null,
+  "index": {
+   "approximation": null,
+   "search_mode": "exact",
+   "type": "in-memory vectors"
+  },
+  "interrupt_options": null,
+  "isolation": "adapter receives only the harness-built input; run from a shell whose user cannot be asked to open labels, and the adapter code opens no files besides its own config",
+  "mechanism_id": "embeddinggemma-300m-exact-v1",
+  "model": {
+   "digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+   "name": "embeddinggemma:300m",
+   "ollama_version": "0.32.1"
+  },
+  "notes": "",
+  "placement": "local",
+  "provider": "Ollama (local)",
+  "registered_at": "2026-10-14T21:09:09Z",
+  "registration_format": "pmm-cd-registration/1",
+  "role": "candidate",
+  "sampling": {},
+  "temporal_use": "none"
+ },
+ "runs": [
+  1,
+  2
+ ],
+ "runs_required": 2,
+ "structural_failures": [],
+ "unstable_cases": [],
+ "verdict": "DOES NOT QUALIFY",
+ "warnings": []
+}

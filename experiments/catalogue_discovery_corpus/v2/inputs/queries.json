@@ -1,0 +1,292 @@
+{
+  "queries": [
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "small",
+      "query_id": "q-001",
+      "recorded_referent_interpretations": [],
+      "text": "Instrumentation assumptions?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-002",
+      "recorded_referent_interpretations": [],
+      "text": "Instrumentation assumptions?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-003",
+      "recorded_referent_interpretations": [],
+      "text": "Zirconium Transducers poster Polarity typography?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-004",
+      "recorded_referent_interpretations": [],
+      "text": "Revise beliefs following contradictory findings."
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-005",
+      "recorded_referent_interpretations": [],
+      "text": "Archived speech implies agreement?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-006",
+      "recorded_referent_interpretations": [],
+      "text": "Telemetry constitutes introspection?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-007",
+      "recorded_referent_interpretations": [],
+      "text": "Promises bind future behaviour."
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-008",
+      "recorded_referent_interpretations": [],
+      "text": "Resolve inches versus millimetres."
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-009",
+      "recorded_referent_interpretations": [],
+      "text": "Vegetation hibernation implies mortality?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-010",
+      "recorded_referent_interpretations": [],
+      "text": "Dustiness necessitates irrigation?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-011",
+      "recorded_referent_interpretations": [],
+      "text": "Blossoming guarantees harvest?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-012",
+      "recorded_referent_interpretations": [],
+      "text": "Checksum proves factual accuracy?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-013",
+      "recorded_referent_interpretations": [],
+      "text": "Prevent accidental erasure spreading to every copy."
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-014",
+      "recorded_referent_interpretations": [],
+      "text": "Could restored outputs differ if computation repeats?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-015",
+      "recorded_referent_interpretations": [],
+      "text": "May ordering a shortlist admit previously excluded documents?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-016",
+      "recorded_referent_interpretations": [],
+      "text": "An intact digest confirms truth."
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-017",
+      "recorded_referent_interpretations": [],
+      "text": "Interpret the bank."
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-018",
+      "recorded_referent_interpretations": [],
+      "text": "Does the instrument need its reference checked?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-019",
+      "recorded_referent_interpretations": [],
+      "text": "What was that lesson?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-020",
+      "recorded_referent_interpretations": [],
+      "text": "What did I decide after that?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-021",
+      "recorded_referent_interpretations": [],
+      "text": "Catalogue the orbital resonances of the newly discovered exoplanets."
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-022",
+      "recorded_referent_interpretations": [],
+      "text": "Translate this medieval manuscript into Sanskrit."
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-023",
+      "recorded_referent_interpretations": [],
+      "text": "Explain the legal inheritance rights of a fictional royal dynasty."
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "empty",
+      "query_id": "q-024",
+      "recorded_referent_interpretations": [],
+      "text": "Instrumentation assumptions?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-025",
+      "recorded_referent_interpretations": [],
+      "text": "What was the earlier backup principle before restoration testing was added?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-026",
+      "recorded_referent_interpretations": [],
+      "text": "Which backup principle explicitly checks recovery by restoring a copy?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-027",
+      "recorded_referent_interpretations": [],
+      "text": "What changed from simply revising conclusions to checking whether contrary observations are reliable?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-028",
+      "recorded_referent_interpretations": [],
+      "text": "How do private sharing consent and limited delegation differ?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-029",
+      "recorded_referent_interpretations": [],
+      "text": "Both participants saw different hours. How can their appointment still coincide?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-030",
+      "recorded_referent_interpretations": [],
+      "text": "Which distinction separates stronger musical emphasis from playing faster?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-031",
+      "recorded_referent_interpretations": [],
+      "text": "What does silence signify within a written score?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-032",
+      "recorded_referent_interpretations": [],
+      "text": "Does a connected pair of records demonstrate causation?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-033",
+      "recorded_referent_interpretations": [],
+      "text": "Would increased pushing address a blunt blade?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-034",
+      "recorded_referent_interpretations": [],
+      "text": "Why might a single successful demonstration mislead us about repeated operation?"
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-035",
+      "recorded_referent_interpretations": [],
+      "text": "Keep early lessons accessible despite a busy present."
+    },
+    {
+      "conversation_inputs": [],
+      "mechanical_references": [],
+      "profile": "crowded",
+      "query_id": "q-036",
+      "recorded_referent_interpretations": [],
+      "text": "Correct the mistaken figure for colleagues who already relied upon it."
+    }
+  ]
+}

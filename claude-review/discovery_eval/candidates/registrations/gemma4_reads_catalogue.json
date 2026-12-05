@@ -1,0 +1,34 @@
+{
+ "registration_format": "pmm-cd-registration/1",
+ "mechanism_id": "gemma4-12b-reads-catalogue-v1",
+ "config_sha256": "bdf19d80fcc9a4521df7a98fc13290b38fe79854db1ca6a9a53edba57a83d4cb",
+ "registered_at": "2026-10-14T21:09:09Z",
+ "deterministic": false,
+ "early_stop_path": false,
+ "interrupt_options": null,
+ "evaluation_informed": false,
+ "calibration_used": [],
+ "model": {
+  "name": "gemma4:12b",
+  "digest": "4eb23ef187e2c5462566d6a1d3bbbc2f1346d0b4327cbb66d58fffbcc9b2b05c",
+  "ollama_version": "0.32.1"
+ },
+ "index": {
+  "type": "none (full catalogue in prompt)",
+  "search_mode": "exact",
+  "approximation": null
+ },
+ "temporal_use": "none",
+ "placement": "local",
+ "hardware": null,
+ "provider": "Ollama (local)",
+ "sampling": {
+  "temperature": 0,
+  "seed": 7,
+  "num_ctx": 16384,
+  "num_predict": 8192
+ },
+ "isolation": "adapter receives only the harness-built input; run from a shell whose user cannot be asked to open labels, and the adapter code opens no files besides its own config",
+ "role": "candidate",
+ "notes": ""
+}

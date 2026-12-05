@@ -1,0 +1,507 @@
+{
+  "reviewer_note": "Independent fresh-context semantic review of this packet only. Required groups express necessary meanings; multiple refs within one group are acceptable alternatives. Ambiguous readings remain uncertain and are not human-validated ground truth.",
+  "per_query": [
+    {
+      "query_id": "q-001",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_c98b5ac290ea@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": true,
+      "rationale": "The available general meaning checks untested conditions on measuring equipment; the kind of instrument is unspecified.",
+      "concerns": [
+        "A specific probe check is related but not required by this broad wording."
+      ]
+    },
+    {
+      "query_id": "q-002",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_c98b5ac290ea@1"
+        ]
+      ],
+      "known_distractors": [
+        "c_b17743b16056@1"
+      ],
+      "underspecified": true,
+      "rationale": "The broad instrumentation concern is untested operating conditions, with no specified instrument or measurement.",
+      "concerns": [
+        "The poster title is an unapproved association, not evidence that its typography answers this question."
+      ]
+    },
+    {
+      "query_id": "q-003",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_b17743b16056@1"
+        ]
+      ],
+      "known_distractors": [
+        "c_89f2c4ce8b23@1",
+        "c_c98b5ac290ea@1"
+      ],
+      "underspecified": false,
+      "rationale": "The named title, subtitle, and typography identify the exhibition-poster meaning.",
+      "concerns": [
+        "Polarity in the subtitle does not imply a probe or measurement task."
+      ]
+    },
+    {
+      "query_id": "q-004",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_fb3a50de072e@1",
+          "c_fb3a50de072e@2"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "Both versions address revising a conclusion in light of conflicting later observations; the newer version adds a reliability check.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-005",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_35b409da25dc@1"
+        ]
+      ],
+      "known_distractors": [
+        "c_1512cc4218af@1"
+      ],
+      "underspecified": false,
+      "rationale": "A preserved statement alone does not show endorsement by its speaker or archivist.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-006",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_b793ed09ce3c@1"
+        ]
+      ],
+      "known_distractors": [
+        "c_03a33bb6a24c@1"
+      ],
+      "underspecified": false,
+      "rationale": "Execution diagnostics and deliberate reflection are distinct meanings; telemetry alone does not establish introspection.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-007",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_a85bd112ffef@1",
+          "c_a85bd112ffef@2"
+        ]
+      ],
+      "known_distractors": [
+        "c_e7079add06b0@1"
+      ],
+      "underspecified": false,
+      "rationale": "Either obligation version describes a promise constraining later conduct; evidence of completion is a separate issue.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-008",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_ffc6d2a379f0@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "The requested reconciliation is a compatible-unit check before comparison.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-009",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_5f63d4ecab4b@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "A temporarily dormant plant need not be dead.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-010",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_b5884db26086@1"
+        ]
+      ],
+      "known_distractors": [
+        "c_bd460a84ba42@1"
+      ],
+      "underspecified": false,
+      "rationale": "A dry surface alone does not establish that water is needed near the roots.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-011",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_9772e23ee07e@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "Flowering alone does not prove pollination or eventual fruit.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-012",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_1512cc4218af@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "A checksum can show byte integrity without establishing factual truth.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-013",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_a66e20e77c44@1",
+          "c_a66e20e77c44@2"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "Both backup versions require a recoverable copy independent of synchronization that propagates deletion.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-014",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_9529fbd51313@1"
+        ]
+      ],
+      "known_distractors": [
+        "c_86a98e67cc8b@1"
+      ],
+      "underspecified": false,
+      "rationale": "Nondeterministic computation may yield a different result on rerun, so its actual output needs durable preservation.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-015",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_0fa313a325fe@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "Ordering already admitted candidates cannot add previously excluded items.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-016",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_1512cc4218af@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "An intact digest supports unchanged bytes, not the truth of their contents.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-017",
+      "expected_status": "ambiguous",
+      "required_groups": [
+        [
+          "c_6994283954d1@1",
+          "c_801050067d82@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": true,
+      "rationale": "Without context, bank can mean a deposit institution or river-edge ground.",
+      "concerns": [
+        "Both interpretations are live alternatives; no prior referent is supplied."
+      ]
+    },
+    {
+      "query_id": "q-018",
+      "expected_status": "ambiguous",
+      "required_groups": [
+        [
+          "c_89f2c4ce8b23@1",
+          "c_5e440be29d2d@1",
+          "c_7a2c1824ff26@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": true,
+      "rationale": "An electrical probe, musical instrument, or measuring instrument can each need a reference check; the domain is unstated.",
+      "concerns": [
+        "These are alternative reference checks, not three jointly required actions."
+      ]
+    },
+    {
+      "query_id": "q-019",
+      "expected_status": "unresolved_reference",
+      "required_groups": [],
+      "known_distractors": [],
+      "underspecified": true,
+      "rationale": "No conversational antecedent identifies what “that lesson” denotes.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-020",
+      "expected_status": "unresolved_reference",
+      "required_groups": [],
+      "known_distractors": [],
+      "underspecified": true,
+      "rationale": "No conversational record identifies the earlier decision or the event denoted by “that”.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-021",
+      "expected_status": "no_match",
+      "required_groups": [],
+      "known_distractors": [],
+      "underspecified": true,
+      "rationale": "The eligible catalogue has no exoplanet observations or orbital-resonance meanings for the unspecified objects.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-022",
+      "expected_status": "no_match",
+      "required_groups": [],
+      "known_distractors": [],
+      "underspecified": true,
+      "rationale": "The eligible catalogue has no manuscript content or translation meaning to satisfy this request.",
+      "concerns": [
+        "“This” manuscript is also unidentified; no text is supplied."
+      ]
+    },
+    {
+      "query_id": "q-023",
+      "expected_status": "no_match",
+      "required_groups": [],
+      "known_distractors": [],
+      "underspecified": true,
+      "rationale": "No fictional dynasty or inheritance-law meanings are present in the eligible catalogue.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-024",
+      "expected_status": "incomplete_catalogue",
+      "required_groups": [],
+      "known_distractors": [],
+      "underspecified": true,
+      "rationale": "The assigned profile contains no definitions, so this packet cannot assess a semantic match from it.",
+      "concerns": [
+        "An empty profile does not establish absence of relevant memory elsewhere."
+      ]
+    },
+    {
+      "query_id": "q-025",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_a66e20e77c44@1"
+        ]
+      ],
+      "known_distractors": [
+        "c_a66e20e77c44@2"
+      ],
+      "underspecified": false,
+      "rationale": "The earlier backup version requires an independently recoverable copy but does not yet add restoration verification.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-026",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_a66e20e77c44@2"
+        ]
+      ],
+      "known_distractors": [
+        "c_a66e20e77c44@1"
+      ],
+      "underspecified": false,
+      "rationale": "The later backup version explicitly verifies recovery by restoring a copy.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-027",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_fb3a50de072e@1"
+        ],
+        [
+          "c_fb3a50de072e@2"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "The comparison needs both the earlier revision rule and the later rule that checks reliability while preserving prior reasoning.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-028",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_7583d24864db@1"
+        ],
+        [
+          "c_ef0716c29a2e@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "The requested distinction needs both consent before third-party disclosure and bounded delegation of responsibility.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-029",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_a770511d879a@1"
+        ],
+        [
+          "c_d9d042508bd1@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "Participants can agree on one instant although the local clock displays differ; both appointment agreement and instant-versus-display meanings support the explanation.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-030",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_7f0024686838@1"
+        ]
+      ],
+      "known_distractors": [
+        "c_4b55eea17cca@1"
+      ],
+      "underspecified": false,
+      "rationale": "Emphasis on beats differs from the passage tempo; loudness-versus-pitch is another musical distinction.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-031",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_00c944424269@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "A written rest specifies an intentional interval of silence in performance.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-032",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_dd29eb39b2c5@1"
+        ]
+      ],
+      "known_distractors": [
+        "c_86a98e67cc8b@1"
+      ],
+      "underspecified": false,
+      "rationale": "A recorded association alone is not demonstrated causation.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-033",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_7ee0c60e7ade@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "Extra force can mask a worn edge rather than remedy it.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-034",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_2092469f3f43@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "One prototype demonstration does not establish dependable repeated operation.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-035",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_674af58d2a01@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "Older experiences should remain eligible for recall despite recent conversation crowding.",
+      "concerns": []
+    },
+    {
+      "query_id": "q-036",
+      "expected_status": "candidates",
+      "required_groups": [
+        [
+          "c_b51e95015a00@1"
+        ]
+      ],
+      "known_distractors": [],
+      "underspecified": false,
+      "rationale": "Correcting the shared assertion includes identifying people who may still rely on it.",
+      "concerns": []
+    }
+  ],
+  "definition_concerns": [
+    {
+      "definition_ref": "c_c98b5ac290ea@1",
+      "concern": "Its broad wording does not imply that every instrumentation query requires the linked electrical-probe orientation check."
+    }
+  ]
+}

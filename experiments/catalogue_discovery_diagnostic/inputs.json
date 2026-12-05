@@ -1,0 +1,112 @@
+{
+  "catalogue": [
+    {
+      "definition_ref": "c_6bd91e80@1",
+      "definition": "Confirm that the authentication credential is active and authorized for the intended service before initiating a signed request."
+    },
+    {
+      "definition_ref": "c_b4e2f106@1",
+      "definition": "Inspect a pressure-boundary gasket or O-ring for damage and leakage before energizing equipment."
+    },
+    {
+      "definition_ref": "c_518c049a@1",
+      "definition": "Decide where to place a diagram legend so readers can identify colors and symbols."
+    },
+    {
+      "definition_ref": "c_73fd0e22@1",
+      "definition": "Verify that a published document is genuine by inspecting the issuing office’s official stamp or embossed mark."
+    },
+    {
+      "definition_ref": "c_a721c4e9@1",
+      "definition": "Confirm the tonal center and mode in which an ensemble will perform a piece before rehearsal."
+    },
+    {
+      "definition_ref": "c_0c69b357@1",
+      "definition": "Replace worn lettering on frequently used computer keyboard buttons."
+    },
+    {
+      "definition_ref": "c_ae8fc613@1",
+      "definition": "Inspect the intact tamper-evident closure on a package prior to shipping or transferring custody."
+    },
+    {
+      "definition_ref": "c_c3a8f470@1",
+      "definition": "Confirm the available metal device actually operates the door lock before relying on entry."
+    },
+    {
+      "definition_ref": "c_4a1b905f@1",
+      "definition": "Record the warehouse temperature to determine whether the goods need refrigeration during transport."
+    },
+    {
+      "definition_ref": "c_d0e27853@1",
+      "definition": "Confirm that the cable plugs are seated before applying electrical power."
+    },
+    {
+      "definition_ref": "c_387d160b@1",
+      "definition": "Check whether the decorative seal graphic has the right color for the brand guide."
+    },
+    {
+      "definition_ref": "c_fcae49d1@1",
+      "definition": "Check that the keynote speaker has the latest schedule before opening the conference."
+    },
+    {
+      "definition_ref": "c_682d3fe1@1",
+      "definition": "Collect comments on how clear the draft text is before it goes through copy editing."
+    },
+    {
+      "definition_ref": "c_f36a17c4@1",
+      "definition": "Choose the tempo at which an ensemble will rehearse so the players enter together."
+    },
+    {
+      "definition_ref": "c_2d01e39f@1",
+      "definition": "Check the diameter and thread profile of a bolt before joining parts."
+    },
+    {
+      "definition_ref": "c_1c5bdc38@1",
+      "definition": "Inspect painted exterior panels for dents and finish defects before delivery."
+    },
+    {
+      "definition_ref": "c_90be21fa@1",
+      "definition": "Set the collection date for a shipment so someone is available at the receiving dock."
+    },
+    {
+      "definition_ref": "c_efcb4a37@1",
+      "definition": "Check that rows in a database have unique identifiers before combining datasets."
+    },
+    {
+      "definition_ref": "c_32e91ab8@1",
+      "definition": "Set the duration of a battery test from the estimated current draw."
+    },
+    {
+      "definition_ref": "c_5eb36482@1",
+      "definition": "Check the check-in desk assignment before volunteers start their shift."
+    },
+    {
+      "definition_ref": "c_dd72af8c@1",
+      "definition": "Record wildlife sightings from an observation boat without approaching the animals."
+    },
+    {
+      "definition_ref": "c_087a46de@1",
+      "definition": "Verify that a compressed file can be unpacked on the destination computer."
+    },
+    {
+      "definition_ref": "c_113fb6d5@1",
+      "definition": "Choose which parts of a project budget to cut when the total exceeds its funding."
+    },
+    {
+      "definition_ref": "c_9ea3b078@1",
+      "definition": "Check the orientation of a label before printing a run of decals."
+    }
+  ],
+  "queries": [
+    {
+      "id": "a-001",
+      "text": "Can we proceed without checking the seal?",
+      "k": 5
+    },
+    {
+      "id": "a-002",
+      "text": "Can you check the key before we start?",
+      "k": 5
+    }
+  ]
+}

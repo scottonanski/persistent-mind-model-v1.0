@@ -25,6 +25,9 @@ def suggest_policy_changes(
     """Suggest policy changes based on failure/success rates."""
     suggestions = []
     for action_kind, stats in outcome_stats.items():
+        # An action with only no_delta observations has no rated outcomes.
+        if stats.get("rated_count") == 0:
+            continue
         failure_rate = stats.get("failure_rate", 0.0)
         success_rate = stats.get("success_rate", 0.0)
         if failure_rate >= failure_threshold:

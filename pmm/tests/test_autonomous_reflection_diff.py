@@ -23,6 +23,12 @@ class MockEventLog:
     def read_tail(self, limit):
         return self.events[-limit:]
 
+    def last_of_kind(self, kind):
+        return next(
+            (event for event in reversed(self.events) if event.get("kind") == kind),
+            None,
+        )
+
     def append(self, **kwargs):
         event_id = len(self.events) + 1
         event = {"id": event_id, **kwargs}

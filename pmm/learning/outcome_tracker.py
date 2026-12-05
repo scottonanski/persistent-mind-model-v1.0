@@ -20,7 +20,7 @@ class OutcomeObservation:
     commitment_id: str
     action_kind: str
     action_payload: str
-    observed_result: str  # "success", "failure", "partial"
+    observed_result: str  # "success", "failure", "partial", "no_delta"
     evidence_event_ids: tuple[int, ...]
 
 

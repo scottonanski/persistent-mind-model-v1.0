@@ -9,6 +9,7 @@ from typing import Optional
 
 from .__init__ import LLMAdapter
 from .dummy_adapter import DummyAdapter
+from .opencode_adapter import OpenCodeGoAdapter
 from .openai_adapter import OpenAIAdapter
 from .ollama_adapter import OllamaAdapter
 
@@ -20,6 +21,8 @@ class LLMFactory:
     def get(self) -> LLMAdapter:
         if self.provider == "openai":
             return OpenAIAdapter()
+        if self.provider == "opencode-go":
+            return OpenCodeGoAdapter()
         if self.provider == "ollama":
             return OllamaAdapter()
         return DummyAdapter()

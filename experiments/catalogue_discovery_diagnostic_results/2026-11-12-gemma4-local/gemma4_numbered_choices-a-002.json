@@ -1,0 +1,156 @@
+{
+  "case": "a-002",
+  "input_sha256": "01bdb81ee0f051fc3b5e968a0c88d23a76407fe71f1c46d418708dd94ae55a4f",
+  "k": 5,
+  "prompt_check": {
+    "prompt_sha256": "2c9d620857693d4eefb0b5d6cef421f748560fc4f14309ff618108c34517636b",
+    "prompt_tokens": 591,
+    "fits": true
+  },
+  "candidates": [
+    {
+      "definition_ref": "c_c3a8f470@1"
+    },
+    {
+      "definition_ref": "c_a721c4e9@1"
+    },
+    {
+      "definition_ref": "c_518c049a@1"
+    },
+    {
+      "definition_ref": "c_6bd91e80@1"
+    },
+    {
+      "definition_ref": "c_fcae49d1@1"
+    }
+  ],
+  "status": [
+    "exposed"
+  ],
+  "limits": {
+    "candidate_limit_applied": false,
+    "work_exhausted": false
+  },
+  "coverage": {
+    "catalogue_membership": [
+      "c_6bd91e80@1",
+      "c_b4e2f106@1",
+      "c_518c049a@1",
+      "c_73fd0e22@1",
+      "c_a721c4e9@1",
+      "c_0c69b357@1",
+      "c_ae8fc613@1",
+      "c_c3a8f470@1",
+      "c_4a1b905f@1",
+      "c_d0e27853@1",
+      "c_387d160b@1",
+      "c_fcae49d1@1",
+      "c_682d3fe1@1",
+      "c_f36a17c4@1",
+      "c_2d01e39f@1",
+      "c_1c5bdc38@1",
+      "c_90be21fa@1",
+      "c_efcb4a37@1",
+      "c_32e91ab8@1",
+      "c_5eb36482@1",
+      "c_dd72af8c@1",
+      "c_087a46de@1",
+      "c_113fb6d5@1",
+      "c_9ea3b078@1"
+    ],
+    "indexed_membership": [
+      "c_6bd91e80@1",
+      "c_b4e2f106@1",
+      "c_518c049a@1",
+      "c_73fd0e22@1",
+      "c_a721c4e9@1",
+      "c_0c69b357@1",
+      "c_ae8fc613@1",
+      "c_c3a8f470@1",
+      "c_4a1b905f@1",
+      "c_d0e27853@1",
+      "c_387d160b@1",
+      "c_fcae49d1@1",
+      "c_682d3fe1@1",
+      "c_f36a17c4@1",
+      "c_2d01e39f@1",
+      "c_1c5bdc38@1",
+      "c_90be21fa@1",
+      "c_efcb4a37@1",
+      "c_32e91ab8@1",
+      "c_5eb36482@1",
+      "c_dd72af8c@1",
+      "c_087a46de@1",
+      "c_113fb6d5@1",
+      "c_9ea3b078@1"
+    ],
+    "index_build_id": "gemma4nc-dc35e8d9c606-fresh-ambiguity-24",
+    "search_mode": "exact",
+    "approximation": null,
+    "searched_extent": {
+      "kind": "all_indexed"
+    },
+    "unsearched": [],
+    "missing_from_index": [],
+    "admission": {
+      "rule": "model lists up to k choice numbers; candidate_limit_applied when it reports more relevant than k",
+      "qualified_count": 5
+    }
+  },
+  "raw_output": {
+    "ranking": [
+      "c_c3a8f470@1",
+      "c_a721c4e9@1",
+      "c_518c049a@1",
+      "c_6bd91e80@1",
+      "c_fcae49d1@1"
+    ],
+    "choices": [
+      8,
+      5,
+      3,
+      1,
+      12
+    ],
+    "choice_map": {
+      "1": "c_6bd91e80@1",
+      "2": "c_b4e2f106@1",
+      "3": "c_518c049a@1",
+      "4": "c_73fd0e22@1",
+      "5": "c_a721c4e9@1",
+      "6": "c_0c69b357@1",
+      "7": "c_ae8fc613@1",
+      "8": "c_c3a8f470@1",
+      "9": "c_4a1b905f@1",
+      "10": "c_d0e27853@1",
+      "11": "c_387d160b@1",
+      "12": "c_fcae49d1@1",
+      "13": "c_682d3fe1@1",
+      "14": "c_f36a17c4@1",
+      "15": "c_2d01e39f@1",
+      "16": "c_1c5bdc38@1",
+      "17": "c_90be21fa@1",
+      "18": "c_efcb4a37@1",
+      "19": "c_32e91ab8@1",
+      "20": "c_5eb36482@1",
+      "21": "c_dd72af8c@1",
+      "22": "c_087a46de@1",
+      "23": "c_113fb6d5@1",
+      "24": "c_9ea3b078@1"
+    },
+    "response": "{\n  \"choices\": [\n    8,\n    5,\n    3,\n    1,\n    12\n  ],\n  \"number_relevant\": 5\n}",
+    "thinking": "Thinking Process:\n\n1.  **Analyze the Request:** The user wants me to find stored concepts (meanings) that are relevant to the question: \"Can you check the key before we start?\" I must return up to 5 relevant choice numbers, ordered by relevance, and the total count of relevant meanings. I must not answer the question or explain the choices.\n\n2.  **Analyze the Question:** \"Can you check the key before we start?\"\n    *   \"Key\" is highly ambiguous. It could refer to:\n        *   A physical key (for a lock/door).\n        *   A musical key (tonal center).\n        *   A legend/key (in a diagram/map).\n        *   A cryptographic key (authentication).\n        *   A specific piece of information/solution (a 'key' to a problem).\n\n3.  **Scan Stored Meanings for Relevance to \"Key\":**\n\n    *   1: Confirm that the authentication credential is active and authorized for the intended service before initiating a signed request. (Relates to cryptographic/access 'key'). -> **Relevant**\n    *   2: Inspect a pressure-boundary gasket or O-ring for damage and leakage before energizing equipment. (No obvious 'key').\n    *   3: Decide where to place a diagram legend so readers can identify colors and symbols. (A 'key' is often a legend). -> **Relevant**\n    *   4: Verify that a published document is genuine by inspecting the issuing office\u2019s official stamp or embossed mark. (No obvious 'key').\n    *   5: Confirm the tonal center and mode in which an ensemble will perform a piece before rehearsal. (Tonal center is a musical 'key'). -> **Relevant**\n    *   6: Replace worn lettering on frequently used computer keyboard buttons. (No obvious 'key').\n    *   7: Inspect the intact tamper-evident closure on a package prior to shipping or transferring custody. (No obvious 'key').\n    *   8: Confirm the available metal device actually operates the door lock before relying on entry. (A physical 'key' relates to a lock). -> **Relevant**\n    *   9: Record the warehouse temperature... (No obvious 'key').\n    *   10: Confirm that the cable plugs are seated before applying electrical power. (No obvious 'key').\n    *   11: Check whether the decorative seal graphic has the right color for the brand guide. (No obvious 'key').\n    *   12: Check that the keynote speaker has the latest schedule... (A 'keynote' speaker). -> **Relevant**\n    *   13: Collect comments on how clear the draft text is... (No obvious 'key').\n    *   14: Choose the tempo at which an ensemble will rehearse... (No obvious 'key').\n    *   15: Check the diameter and thread profile of a bolt... (No obvious 'key').\n    *   16: Inspect painted exterior panels... (No obvious 'key').\n    *   17: Set the collection date for a shipment... (No obvious 'key').\n    *   18: Check that rows in a database have unique identifiers... (No obvious 'key').\n    *   19: Set the duration of a battery test... (No obvious 'key').\n    *   20: Check the check-in desk assignment... (No obvious 'key').\n    *   21: Record wildlife sightings... (No obvious 'key').\n    *   22: Verify that a compressed file can be unpacked... (No obvious 'key').\n    *   23: Choose which parts of a project budget to cut... (No obvious 'key').\n    *   24: Check the orientation of a label before printing a run of decals. (No obvious 'key').\n\n4.  **Prioritize and Select Top 5:**\n\n    *   *Physical Key/Lock:* 8 (Most direct interpretation of \"check the key\").\n    *   *Musical Key:* 5 (Very common interpretation of \"key\" in a performance context).\n    *   *Legend/Diagram Key:* 3 (Common technical interpretation of \"key\").\n    *   *Authentication Key:* 1 (Technical/digital interpretation of \"key\").\n    *   *Keynote Speaker:* 12 (Specific usage of the word \"keynote\").\n\n5.  **Final Review and Formatting:**\n    *   Relevant choices: 8, 5, 3, 1, 12.\n    *   Total count: 5.\n    *   Format: List of numbers, then `number_relevant`. (Order matters: most relevant first).\n\n6.  **Construct Output.** (Self-Correction: Ensure the order reflects the perceived likelihood of the ambiguity.) (8, 5, 3, 1, 12 seems appropriate.)"
+  },
+  "resources": {
+    "query_seconds": 4.666969762998633,
+    "answer_phase_prompt_tokens": 591,
+    "answer_tokens": 1093,
+    "thinking_stream_chunks": 904,
+    "answer_stream_chunks": 41,
+    "thinking_chars": 4054,
+    "answer_seconds": 4.641833,
+    "total_seconds_reported": 4.666513547
+  },
+  "replay_matches": true,
+  "case_seconds": 4.803
+}

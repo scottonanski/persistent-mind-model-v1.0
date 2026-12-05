@@ -1,0 +1,8 @@
+{
+  "format": "pmm-catalogue-ambiguity-diagnostic/1",
+  "status": "diagnostic-only",
+  "sha256": {
+    "inputs.json": "d98a9403927b1e551f298bec52a9da3fff561ee5edae365d5406e8dfdf22b1dd",
+    "oracle.json": "fce4b277a729fa76e68ff2bdebcb5fed9f87f15db584ad8465e02a6c9c1f57e5"
+  }
+}

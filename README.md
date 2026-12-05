@@ -36,6 +36,10 @@ conscious or equivalent to a biological mind.
 - [Cognitive Charter](docs/PMM-COGNITIVE-CHARTER.md) — the intended architecture
   and the boundaries PMM must preserve.
 - [System Guide](docs/PMM-SYSTEM-GUIDE.md) — how the current implementation works.
+- [Semantic Retrieval Audit](docs/SEMANTIC-RETRIEVAL-AUDIT.md) — demonstrated
+  discovery failures and withdrawal of the lexical historical-recall repair.
+- [Semantic Retrieval Architecture](docs/SEMANTIC-RETRIEVAL-ARCHITECTURE.md) —
+  frozen pending contract selection; invariants and acceptance criteria.
 - [Current Status and Roadmap](pmm-improvement-progress.md) — where the project is
   now and the next selected task.
 - [Contributing](CONTRIBUTING.md) — development and verification rules.

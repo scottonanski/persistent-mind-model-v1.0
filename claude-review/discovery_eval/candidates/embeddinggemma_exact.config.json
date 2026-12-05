@@ -1,0 +1,25 @@
+{
+ "mechanism_id": "embeddinggemma-300m-exact-v1",
+ "model": "embeddinggemma:300m",
+ "model_digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+ "ollama_host": "http://127.0.0.1:11434",
+ "ollama_version": "0.32.1",
+ "model_details": {
+  "parent_model": "embeddinggemma:300m-bf16",
+  "format": "gguf",
+  "family": "gemma3",
+  "families": [
+   "gemma3"
+  ],
+  "parameter_size": "307.58M",
+  "quantization_level": "BF16"
+ },
+ "query_prefix": "task: search result | query: ",
+ "document_prefix": "title: none | text: ",
+ "similarity": "cosine on L2-normalised vectors",
+ "search_mode": "exact",
+ "tie_break": "catalogue order",
+ "options": {},
+ "timeout_seconds": 120,
+ "temporal_use": "none"
+}

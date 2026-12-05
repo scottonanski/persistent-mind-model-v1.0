@@ -80,6 +80,40 @@ def test_emit_policy_update():
     assert '"decrease_frequency"' in policy_event["content"]
 
 
+def test_policy_update_deduplicates_beyond_recent_tail():
+    with EventLog(":memory:") as log:
+        kernel = AutonomyKernel(log)
+        log.append(
+            kind="outcome_observation",
+            content=json.dumps(
+                {"action_kind": "autonomy_reflect", "observed_result": "success"}
+            ),
+        )
+        kernel._maybe_emit_policy_update()
+        first = log.read_by_kind("policy_update")
+        assert len(first) == 1
+        interval = kernel.thresholds["reflection_interval"]
+
+        for i in range(201):
+            log.append(kind="user_message", content=f"unrelated event {i}")
+
+        kernel._maybe_emit_policy_update()
+        assert log.read_by_kind("policy_update") == first
+        assert kernel.thresholds["reflection_interval"] == interval
+
+        for _ in range(3):
+            log.append(
+                kind="outcome_observation",
+                content=json.dumps(
+                    {"action_kind": "autonomy_reflect", "observed_result": "failure"}
+                ),
+            )
+        kernel._maybe_emit_policy_update()
+        updates = log.read_by_kind("policy_update")
+        assert len(updates) == 2
+        assert kernel.thresholds["reflection_interval"] == interval + 1
+
+
 def test_threshold_adaptation():
     """Test that meta-policy updates adapt thresholds."""
     log = EventLog(":memory:")

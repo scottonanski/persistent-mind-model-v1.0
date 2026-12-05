@@ -376,8 +376,7 @@ class AutonomyKernel:
                 "suggestions": [...]
             }
 
-        This handler maps these semantic changes onto the kernel's internal
-        thresholds in a deterministic, idempotent way:
+        This handler maps these changes onto the kernel's internal thresholds:
 
         - \"increase_frequency\"  => decrease the corresponding interval.
         - \"decrease_frequency\"  => increase the corresponding interval.
@@ -1329,15 +1328,7 @@ class AutonomyKernel:
         content = build_policy_update_content(suggestions)
         content_str = json.dumps(content, sort_keys=True, separators=(",", ":"))
 
-        # Find last policy_update
-        events = self.eventlog.read_all()[-200:]  # Bounded scan
-        last_policy = None
-        for e in reversed(events):
-            if e.get("kind") == "policy_update":
-                last_policy = e
-                break
-
-        # Idempotent: skip if identical
+        last_policy = self.eventlog.last_of_kind("policy_update")
         if last_policy and (last_policy.get("content") or "") == content_str:
             return
 

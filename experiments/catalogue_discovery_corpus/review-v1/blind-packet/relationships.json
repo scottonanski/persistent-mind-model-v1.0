@@ -1,0 +1,33 @@
+{
+  "relationships": [
+    {
+      "edge_id": "e-001",
+      "from": "c_c98b5ac290ea@1",
+      "recorded_at": 60,
+      "relation": "requires",
+      "to": "c_89f2c4ce8b23@1"
+    },
+    {
+      "edge_id": "e-002",
+      "from": "c_1512cc4218af@1",
+      "recorded_at": 61,
+      "relation": "distinguishes_from",
+      "to": "c_35b409da25dc@1"
+    },
+    {
+      "edge_id": "e-003",
+      "from": "c_a85bd112ffef@1",
+      "recorded_at": 62,
+      "relation": "requires",
+      "to": "c_e7079add06b0@1"
+    },
+    {
+      "edge_id": "e-004",
+      "from": "c_c98b5ac290ea@1",
+      "recorded_at": 63,
+      "relation": "unapproved_association",
+      "to": "c_b17743b16056@1"
+    }
+  ],
+  "scope": "authored semantic relations; no expected paths or source labels supplied"
+}

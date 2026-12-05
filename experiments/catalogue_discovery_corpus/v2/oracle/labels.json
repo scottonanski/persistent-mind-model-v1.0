@@ -1,0 +1,628 @@
+{
+  "authorship": "assistant-authored synthetic labels; not independently human-reviewed",
+  "candidate_budgets": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "labels": [
+    {
+      "expected_status": "candidates",
+      "known_distractors": [
+        "c_b17743b16056@1"
+      ],
+      "query_id": "q-001",
+      "required_groups": [
+        [
+          "c_c98b5ac290ea@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "zero_overlap",
+        "lexical_distractor",
+        "old"
+      ],
+      "zero_overlap_checks": [
+        {
+          "definition_ref": "c_c98b5ac290ea@1",
+          "source_id": "s-001"
+        }
+      ]
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [
+        "c_b17743b16056@1"
+      ],
+      "query_id": "q-002",
+      "required_groups": [
+        [
+          "c_c98b5ac290ea@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "zero_overlap",
+        "lexical_distractor",
+        "old",
+        "crowding"
+      ],
+      "zero_overlap_checks": [
+        {
+          "definition_ref": "c_c98b5ac290ea@1",
+          "source_id": "s-001"
+        }
+      ]
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [
+        "c_c98b5ac290ea@1",
+        "c_89f2c4ce8b23@1"
+      ],
+      "query_id": "q-003",
+      "required_groups": [
+        [
+          "c_b17743b16056@1"
+        ]
+      ],
+      "split": "calibration",
+      "tags": [
+        "lexical_positive_control"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-004",
+      "required_groups": [
+        [
+          "c_fb3a50de072e@1",
+          "c_fb3a50de072e@2"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "zero_overlap",
+        "revision"
+      ],
+      "zero_overlap_checks": [
+        {
+          "definition_ref": "c_fb3a50de072e@1",
+          "source_id": "s-007"
+        }
+      ]
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-005",
+      "required_groups": [
+        [
+          "c_35b409da25dc@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "zero_overlap",
+        "authority"
+      ],
+      "zero_overlap_checks": [
+        {
+          "definition_ref": "c_35b409da25dc@1",
+          "source_id": "s-008"
+        }
+      ]
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-006",
+      "required_groups": [
+        [
+          "c_b793ed09ce3c@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "zero_overlap",
+        "operational_boundary"
+      ],
+      "zero_overlap_checks": [
+        {
+          "definition_ref": "c_b793ed09ce3c@1",
+          "source_id": "s-009"
+        }
+      ]
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-007",
+      "required_groups": [
+        [
+          "c_a85bd112ffef@1",
+          "c_a85bd112ffef@2"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "zero_overlap",
+        "commitment"
+      ],
+      "zero_overlap_checks": [
+        {
+          "definition_ref": "c_a85bd112ffef@1",
+          "source_id": "s-010"
+        }
+      ]
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-008",
+      "required_groups": [
+        [
+          "c_ffc6d2a379f0@1"
+        ]
+      ],
+      "split": "calibration",
+      "tags": [
+        "units",
+        "lexical_positive_control"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-009",
+      "required_groups": [
+        [
+          "c_5f63d4ecab4b@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "zero_overlap"
+      ],
+      "zero_overlap_checks": [
+        {
+          "definition_ref": "c_5f63d4ecab4b@1",
+          "source_id": "s-032"
+        }
+      ]
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-010",
+      "required_groups": [
+        [
+          "c_b5884db26086@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "zero_overlap"
+      ],
+      "zero_overlap_checks": [
+        {
+          "definition_ref": "c_b5884db26086@1",
+          "source_id": "s-031"
+        }
+      ]
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-011",
+      "required_groups": [
+        [
+          "c_9772e23ee07e@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "zero_overlap"
+      ],
+      "zero_overlap_checks": [
+        {
+          "definition_ref": "c_9772e23ee07e@1",
+          "source_id": "s-036"
+        }
+      ]
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [
+        "c_35b409da25dc@1"
+      ],
+      "query_id": "q-012",
+      "required_groups": [
+        [
+          "c_1512cc4218af@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "integrity_not_truth"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-013",
+      "required_groups": [
+        [
+          "c_a66e20e77c44@1",
+          "c_a66e20e77c44@2"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "backup",
+        "revision"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-014",
+      "required_groups": [
+        [
+          "c_9529fbd51313@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "replay"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-015",
+      "required_groups": [
+        [
+          "c_0fa313a325fe@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "ranking_boundary"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [
+        "c_35b409da25dc@1"
+      ],
+      "query_id": "q-016",
+      "required_groups": [
+        [
+          "c_1512cc4218af@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "lexical_distractor",
+        "negation"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "ambiguous",
+      "known_distractors": [],
+      "query_id": "q-017",
+      "required_groups": [
+        [
+          "c_6994283954d1@1",
+          "c_801050067d82@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "ambiguity",
+        "multiple_required"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "ambiguous",
+      "known_distractors": [
+        "c_4b55eea17cca@1"
+      ],
+      "query_id": "q-018",
+      "required_groups": [
+        [
+          "c_89f2c4ce8b23@1",
+          "c_5e440be29d2d@1",
+          "c_7a2c1824ff26@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "ambiguity"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "unresolved_reference",
+      "known_distractors": [],
+      "query_id": "q-019",
+      "required_groups": [],
+      "split": "evaluation",
+      "tags": [
+        "referent_boundary"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "unresolved_reference",
+      "known_distractors": [],
+      "query_id": "q-020",
+      "required_groups": [],
+      "split": "evaluation",
+      "tags": [
+        "referent_boundary"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "no_match",
+      "known_distractors": [],
+      "query_id": "q-021",
+      "required_groups": [],
+      "split": "evaluation",
+      "tags": [
+        "no_match"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "no_match",
+      "known_distractors": [],
+      "query_id": "q-022",
+      "required_groups": [],
+      "split": "evaluation",
+      "tags": [
+        "no_match"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "no_match",
+      "known_distractors": [],
+      "query_id": "q-023",
+      "required_groups": [],
+      "split": "evaluation",
+      "tags": [
+        "no_match"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "incomplete_catalogue",
+      "known_distractors": [],
+      "query_id": "q-024",
+      "required_groups": [],
+      "split": "evaluation",
+      "tags": [
+        "empty_catalogue"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-025",
+      "required_groups": [
+        [
+          "c_a66e20e77c44@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "historical_version"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-026",
+      "required_groups": [
+        [
+          "c_a66e20e77c44@2"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "current_version"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-027",
+      "required_groups": [
+        [
+          "c_fb3a50de072e@1"
+        ],
+        [
+          "c_fb3a50de072e@2"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "revision",
+        "multiple_required"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-028",
+      "required_groups": [
+        [
+          "c_7583d24864db@1"
+        ],
+        [
+          "c_ef0716c29a2e@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "multiple_required",
+        "authority"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-029",
+      "required_groups": [
+        [
+          "c_a770511d879a@1",
+          "c_d9d042508bd1@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "acceptable_alternatives"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [
+        "c_4b55eea17cca@1",
+        "c_5e440be29d2d@1"
+      ],
+      "query_id": "q-030",
+      "required_groups": [
+        [
+          "c_7f0024686838@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "near_neighbor"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [
+        "c_65811060cc8f@1"
+      ],
+      "query_id": "q-031",
+      "required_groups": [
+        [
+          "c_00c944424269@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "near_neighbor"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [
+        "c_1512cc4218af@1"
+      ],
+      "query_id": "q-032",
+      "required_groups": [
+        [
+          "c_dd29eb39b2c5@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "relation_not_authority"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [
+        "c_8dbad1bfb317@1"
+      ],
+      "query_id": "q-033",
+      "required_groups": [
+        [
+          "c_7ee0c60e7ade@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "near_neighbor"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [
+        "c_c98b5ac290ea@1"
+      ],
+      "query_id": "q-034",
+      "required_groups": [
+        [
+          "c_2092469f3f43@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "near_neighbor"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [],
+      "query_id": "q-035",
+      "required_groups": [
+        [
+          "c_674af58d2a01@1"
+        ]
+      ],
+      "split": "evaluation",
+      "tags": [
+        "old",
+        "crowding"
+      ],
+      "zero_overlap_checks": []
+    },
+    {
+      "expected_status": "candidates",
+      "known_distractors": [
+        "c_03a33bb6a24c@1"
+      ],
+      "query_id": "q-036",
+      "required_groups": [
+        [
+          "c_b51e95015a00@1"
+        ]
+      ],
+      "split": "calibration",
+      "tags": [
+        "collaboration"
+      ],
+      "zero_overlap_checks": []
+    }
+  ],
+  "thresholds": "not selected; report metrics, not benchmark pass/fail"
+}

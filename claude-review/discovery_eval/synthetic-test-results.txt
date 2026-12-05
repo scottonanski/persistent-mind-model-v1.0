@@ -1,0 +1,35 @@
+PASS  perfect mechanism, deterministic                                expected QUALIFIES FOR FURTHER EVALUATION  got QUALIFIES FOR FURTHER EVALUATION (k=1 feasible 25, populations 27/9, runs [1, 2])
+PASS  perfect, approximate search, has early-stop path                expected QUALIFIES FOR FURTHER EVALUATION  got QUALIFIES FOR FURTHER EVALUATION
+PASS  boundary: 24/27 at k5, 26/27 at k10, zero-overlap 8/9 at k5     expected QUALIFIES FOR FURTHER EVALUATION  got QUALIFIES FOR FURTHER EVALUATION
+PASS  one below: 23/27 at k5                                          expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  25/27 at k10                                                    expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  zero-overlap miss at k10                                        expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  latest-version-only bias                                        expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  q-018 keeps only two senses at k3                               expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  q-017 keeps one sense at k10                                    expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  worst-run rule: one of five runs drops to 25/27                 expected DOES NOT QUALIFY                  got DOES NOT QUALIFY (unstable: ['q-012 k=10', 'q-014 k=10'])
+PASS  declared deterministic but runs differ                          expected INCOMPLETE                        got INCOMPLETE
+PASS  calibration misses only                                         expected QUALIFIES FOR FURTHER EVALUATION  got QUALIFIES FOR FURTHER EVALUATION
+PASS  distractor ranked first, except q-018 (report only)             expected QUALIFIES FOR FURTHER EVALUATION  got QUALIFIES FOR FURTHER EVALUATION (right meaning above distractor at k=10: 0 of 9)
+PASS  distractor ranked first on q-018 too: pushes a sense out at k3  expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  no-match abstention                                             expected QUALIFIES FOR FURTHER EVALUATION  got QUALIFIES FOR FURTHER EVALUATION
+PASS  search extent not stated                                        expected QUALIFIES FOR FURTHER EVALUATION  got QUALIFIES FOR FURTHER EVALUATION
+PASS  evaluation-informed candidate                                   expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  out-of-profile candidate                                        expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  more than k candidates                                          expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  duplicate candidate                                             expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  empty catalogue reported as none_exposed                        expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  source id leaked                                                expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  interpretation field in output                                  expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  missing index entries hidden                                    expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  trimmed but no limit flag                                       expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  stopped early without remainder                                 expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  replay mismatch                                                 expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  unavailable mechanism returns a substitute                      expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  tampered input digest                                           expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  tampered input copy                                             expected DOES NOT QUALIFY                  got DOES NOT QUALIFY
+PASS  missing calls                                                   expected INCOMPLETE                        got INCOMPLETE
+PASS  controls missing                                                expected INCOMPLETE                        got INCOMPLETE
+PASS  real candidate blocked without approval                         expected refused                           got refused
+
+33 of 33 scenarios behaved as expected. Outputs were written to a scratch folder outside the repo and the corpus.

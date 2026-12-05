@@ -1,0 +1,51 @@
+{
+  "worker_exit": 0,
+  "diagnostic_only": true,
+  "cases": [
+    {
+      "adapter": "gemma4_numbered_choices",
+      "case": "a-001",
+      "status": [
+        "exposed"
+      ],
+      "supported_ranks": {
+        "c_b4e2f106@1": 3,
+        "c_73fd0e22@1": 2,
+        "c_ae8fc613@1": 1,
+        "c_387d160b@1": 5
+      },
+      "missing": [],
+      "marginal": [],
+      "other": [
+        "c_6bd91e80@1"
+      ]
+    },
+    {
+      "adapter": "gemma4_numbered_choices",
+      "case": "a-002",
+      "status": [
+        "exposed"
+      ],
+      "supported_ranks": {
+        "c_6bd91e80@1": 4,
+        "c_a721c4e9@1": 2,
+        "c_c3a8f470@1": 1
+      },
+      "missing": [
+        "c_efcb4a37@1"
+      ],
+      "marginal": [
+        "c_518c049a@1"
+      ],
+      "other": [
+        "c_fcae49d1@1"
+      ]
+    }
+  ],
+  "cleanup": {
+    "verified": true,
+    "still_loaded": [],
+    "stop_errors": []
+  },
+  "elapsed_seconds": 22.634
+}

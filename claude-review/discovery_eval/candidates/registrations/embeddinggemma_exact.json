@@ -1,0 +1,29 @@
+{
+ "registration_format": "pmm-cd-registration/1",
+ "mechanism_id": "embeddinggemma-300m-exact-v1",
+ "config_sha256": "881b4dae8c0453f71abb62423c7cb4c26cb02166dd48994cafade04396a6912c",
+ "registered_at": "2026-10-14T21:09:09Z",
+ "deterministic": true,
+ "early_stop_path": false,
+ "interrupt_options": null,
+ "evaluation_informed": false,
+ "calibration_used": [],
+ "model": {
+  "name": "embeddinggemma:300m",
+  "digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+  "ollama_version": "0.32.1"
+ },
+ "index": {
+  "type": "in-memory vectors",
+  "search_mode": "exact",
+  "approximation": null
+ },
+ "temporal_use": "none",
+ "placement": "local",
+ "hardware": null,
+ "provider": "Ollama (local)",
+ "sampling": {},
+ "isolation": "adapter receives only the harness-built input; run from a shell whose user cannot be asked to open labels, and the adapter code opens no files besides its own config",
+ "role": "candidate",
+ "notes": ""
+}

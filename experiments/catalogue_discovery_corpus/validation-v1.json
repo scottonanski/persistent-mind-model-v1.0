@@ -1,0 +1,50 @@
+{
+  "manifest_sha256": "344a53d53e7272bdb8c380e697b72c226071c3bc8989b5a7907c406fa7b30ab0",
+  "negative_checks": [
+    {
+      "case": "changed frozen bytes",
+      "manifest_resealed_in_disposable_copy_to_exercise_structural_check": false,
+      "reason": "hash mismatch: inputs/queries.json",
+      "rejected": true
+    },
+    {
+      "case": "expected source outside catalogue",
+      "manifest_resealed_in_disposable_copy_to_exercise_structural_check": true,
+      "reason": "expected concept absent from query catalogue",
+      "rejected": true
+    },
+    {
+      "case": "answer metadata leaked into input",
+      "manifest_resealed_in_disposable_copy_to_exercise_structural_check": true,
+      "reason": "answer metadata in query input",
+      "rejected": true
+    },
+    {
+      "case": "false zero-overlap claim",
+      "manifest_resealed_in_disposable_copy_to_exercise_structural_check": true,
+      "reason": "query/definition overlap: q-001",
+      "rejected": true
+    },
+    {
+      "case": "reverse graph path asserted",
+      "manifest_resealed_in_disposable_copy_to_exercise_structural_check": true,
+      "reason": "graph control definitions disagree",
+      "rejected": true
+    }
+  ],
+  "positive_verification": {
+    "calibration_queries": 3,
+    "candidate_discovery_run": false,
+    "checked": "frozen bytes, structural references, declared literal-word disjointness and fixture controls",
+    "concept_handles": 48,
+    "corpus_id": "pmm-catalogue-discovery-v1",
+    "definition_versions": 52,
+    "evaluation_queries": 33,
+    "fixture_graph_controls": 3,
+    "queries": 36,
+    "semantic_label_review": "assistant-authored; independent review pending",
+    "zero_overlap_pairs": 11,
+    "zero_overlap_queries": 9
+  },
+  "scope": "structural fixture checks only; no semantic discovery benchmark or independent label review"
+}

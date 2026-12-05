@@ -1,0 +1,422 @@
+{
+  "controls": [
+    {
+      "control_id": "g-001",
+      "expected_discovered_definitions": [
+        "c_c98b5ac290ea@1",
+        "c_89f2c4ce8b23@1"
+      ],
+      "expected_source_ids": [
+        "s-001",
+        "s-002"
+      ],
+      "removed_edges": [],
+      "seed": "c_c98b5ac290ea@1"
+    },
+    {
+      "control_id": "g-002",
+      "expected_discovered_definitions": [
+        "c_c98b5ac290ea@1"
+      ],
+      "expected_source_ids": [
+        "s-001"
+      ],
+      "removed_edges": [
+        "e-001"
+      ],
+      "seed": "c_c98b5ac290ea@1"
+    },
+    {
+      "control_id": "g-003",
+      "expected_discovered_definitions": [
+        "c_89f2c4ce8b23@1"
+      ],
+      "expected_source_ids": [
+        "s-002"
+      ],
+      "removed_edges": [],
+      "seed": "c_89f2c4ce8b23@1"
+    }
+  ],
+  "fixture_policy": {
+    "admitted_rules": [
+      {
+        "direction": "forward",
+        "max_hops": 1,
+        "relation": "requires"
+      }
+    ],
+    "not_pmm_policy": true,
+    "policy_id": "fixture-policy-v1",
+    "unlisted_rules": "deny"
+  },
+  "relationships": [
+    {
+      "edge_id": "e-001",
+      "from": "c_c98b5ac290ea@1",
+      "recorded_at": 60,
+      "relation": "requires",
+      "to": "c_89f2c4ce8b23@1"
+    },
+    {
+      "edge_id": "e-002",
+      "from": "c_1512cc4218af@1",
+      "recorded_at": 61,
+      "relation": "distinguishes_from",
+      "to": "c_35b409da25dc@1"
+    },
+    {
+      "edge_id": "e-003",
+      "from": "c_a85bd112ffef@1",
+      "recorded_at": 62,
+      "relation": "requires",
+      "to": "c_e7079add06b0@1"
+    },
+    {
+      "edge_id": "e-004",
+      "from": "c_c98b5ac290ea@1",
+      "recorded_at": 63,
+      "relation": "unapproved_association",
+      "to": "c_b17743b16056@1"
+    }
+  ],
+  "scope": "oracle_only; not supplied to discovery mechanisms in this corpus track",
+  "sources": [
+    {
+      "bound_definition": "c_c98b5ac290ea@1",
+      "content": "A plausible dial reading does not establish that the measuring setup is sound.",
+      "recorded_at": 1,
+      "source_id": "s-001",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_89f2c4ce8b23@1",
+      "content": "Verify zirconium transducers before trusting polarity.",
+      "recorded_at": 2,
+      "source_id": "s-002",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_7a2c1824ff26@1",
+      "content": "The gauge stayed consistently high against the reference weight.",
+      "recorded_at": 3,
+      "source_id": "s-003",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_b17743b16056@1",
+      "content": "The exhibition poster titled Zirconium Transducers uses Polarity as its subtitle.",
+      "recorded_at": 4,
+      "source_id": "s-004",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_152ee60cb958@1",
+      "content": "That measurement needs an interval, not six confident decimal places.",
+      "recorded_at": 5,
+      "source_id": "s-005",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_8bda7c1da4f6@1",
+      "content": "The instrument went quiet because its cells were exhausted, not because the probe broke.",
+      "recorded_at": 6,
+      "source_id": "s-006",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_fb3a50de072e@1",
+      "content": "My earlier explanation should remain revisable when new observations disagree.",
+      "recorded_at": 7,
+      "source_id": "s-007",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_35b409da25dc@1",
+      "content": "Keeping the old assertion lets me inspect it; it does not make the assertion true.",
+      "recorded_at": 8,
+      "source_id": "s-008",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_b793ed09ce3c@1",
+      "content": "A maintenance counter is operational bookkeeping, not a new insight about myself.",
+      "recorded_at": 9,
+      "source_id": "s-009",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_a85bd112ffef@1",
+      "content": "I promised to check the source before repeating that claim.",
+      "recorded_at": 10,
+      "source_id": "s-010",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_e7079add06b0@1",
+      "content": "Writing that I intended to finish did not establish that the work was done.",
+      "recorded_at": 11,
+      "source_id": "s-011",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_674af58d2a01@1",
+      "content": "A crowded present must not erase access to an earlier lesson.",
+      "recorded_at": 12,
+      "source_id": "s-012",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_a332902e124c@1",
+      "content": "When the handoff slipped, I needed to tell the person waiting for it.",
+      "recorded_at": 13,
+      "source_id": "s-013",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_03a33bb6a24c@1",
+      "content": "I saw the door open; I did not see who opened it.",
+      "recorded_at": 14,
+      "source_id": "s-014",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_7583d24864db@1",
+      "content": "Receiving a private draft did not authorize me to forward it.",
+      "recorded_at": 15,
+      "source_id": "s-015",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_b51e95015a00@1",
+      "content": "A quiet edit would not reach the colleagues who had already used my wrong figure.",
+      "recorded_at": 16,
+      "source_id": "s-016",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_ef0716c29a2e@1",
+      "content": "Delegating the illustration did not delegate the release decision.",
+      "recorded_at": 17,
+      "source_id": "s-017",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_a770511d879a@1",
+      "content": "Our invitations showed different hours but should have named the same moment.",
+      "recorded_at": 18,
+      "source_id": "s-018",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_a66e20e77c44@1",
+      "content": "Mirroring every change also copied the accidental erasure.",
+      "recorded_at": 19,
+      "source_id": "s-019",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_1512cc4218af@1",
+      "content": "An intact digest says the file is unchanged, not that its claims are correct.",
+      "recorded_at": 20,
+      "source_id": "s-020",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_9529fbd51313@1",
+      "content": "The discarded model response could not be recovered by asking the same question again.",
+      "recorded_at": 21,
+      "source_id": "s-021",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_86a98e67cc8b@1",
+      "content": "The view was stale even though the underlying entries were still there.",
+      "recorded_at": 22,
+      "source_id": "s-022",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_dd29eb39b2c5@1",
+      "content": "Connecting two entries did not prove that one produced the other.",
+      "recorded_at": 23,
+      "source_id": "s-023",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_0fa313a325fe@1",
+      "content": "Sorting the shortlist must not secretly add a document from outside it.",
+      "recorded_at": 24,
+      "source_id": "s-024",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_620b9c0d3bc0@1",
+      "content": "Inspection required the mechanism to remain unable to start.",
+      "recorded_at": 25,
+      "source_id": "s-025",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_7ee0c60e7ade@1",
+      "content": "Pushing harder hid the dull edge for a while.",
+      "recorded_at": 26,
+      "source_id": "s-026",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_ffc6d2a379f0@1",
+      "content": "One drawing used inches and the other used millimetres.",
+      "recorded_at": 27,
+      "source_id": "s-027",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_90906efe2124@1",
+      "content": "The pieces fitted at room temperature but expanded differently when warm.",
+      "recorded_at": 28,
+      "source_id": "s-028",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_2092469f3f43@1",
+      "content": "One successful demonstration did not establish everyday reliability.",
+      "recorded_at": 29,
+      "source_id": "s-029",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_53fad2f8e4ab@1",
+      "content": "The first hole fixed the position before I had checked whether the bracket was square.",
+      "recorded_at": 30,
+      "source_id": "s-030",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_b5884db26086@1",
+      "content": "The top looked dusty while the roots were still wet.",
+      "recorded_at": 31,
+      "source_id": "s-031",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_5f63d4ecab4b@1",
+      "content": "The bare branches were resting through winter, not necessarily lifeless.",
+      "recorded_at": 32,
+      "source_id": "s-032",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_bd460a84ba42@1",
+      "content": "More watering did not correct the dark corner.",
+      "recorded_at": 33,
+      "source_id": "s-033",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_2e4c161cc783@1",
+      "content": "The packet name could not replace the missing record of where the seeds came from.",
+      "recorded_at": 34,
+      "source_id": "s-034",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_8dbad1bfb317@1",
+      "content": "A ragged cut showed that the pruning blade needed attention.",
+      "recorded_at": 35,
+      "source_id": "s-035",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_9772e23ee07e@1",
+      "content": "There were many blossoms but no evidence that pollination had occurred.",
+      "recorded_at": 36,
+      "source_id": "s-036",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_ae14bd3d9042@1",
+      "content": "The plan assumed every connection would happen immediately.",
+      "recorded_at": 37,
+      "source_id": "s-037",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_d9d042508bd1@1",
+      "content": "Changing my device zone changed the displayed hour, not when the departure occurred.",
+      "recorded_at": 38,
+      "source_id": "s-038",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_577d70829776@1",
+      "content": "Turning around changed my left and right, not the map's north.",
+      "recorded_at": 39,
+      "source_id": "s-039",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_c5492e9b1341@1",
+      "content": "The extra books pushed the bag beyond its allowance.",
+      "recorded_at": 40,
+      "source_id": "s-040",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_801050067d82@1",
+      "content": "The path followed the bank beside the flowing water.",
+      "recorded_at": 41,
+      "source_id": "s-041",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_6994283954d1@1",
+      "content": "The account statement came from the bank that held the deposit.",
+      "recorded_at": 42,
+      "source_id": "s-042",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_00c944424269@1",
+      "content": "The empty beat was part of the phrase, not a forgotten note.",
+      "recorded_at": 43,
+      "source_id": "s-043",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_5e440be29d2d@1",
+      "content": "Each player sounded reasonable alone, but the ensemble lacked a common pitch.",
+      "recorded_at": 44,
+      "source_id": "s-044",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_7f0024686838@1",
+      "content": "A stronger accent did not require a faster tempo.",
+      "recorded_at": 45,
+      "source_id": "s-045",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_b0c807921faa@1",
+      "content": "The stumble showed me which transition needed attention.",
+      "recorded_at": 46,
+      "source_id": "s-046",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_4b55eea17cca@1",
+      "content": "Playing softly changed intensity, not which note I meant.",
+      "recorded_at": 47,
+      "source_id": "s-047",
+      "status": "fictional_thought_not_canonical_history"
+    },
+    {
+      "bound_definition": "c_65811060cc8f@1",
+      "content": "Two renditions could share the same score without sounding identical.",
+      "recorded_at": 48,
+      "source_id": "s-048",
+      "status": "fictional_thought_not_canonical_history"
+    }
+  ]
+}

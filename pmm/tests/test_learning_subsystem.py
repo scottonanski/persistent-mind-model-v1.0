@@ -57,6 +57,36 @@ def test_aggregate_outcomes():
     assert stats["summarize"]["success_rate"] == 1.0
 
 
+def test_no_delta_is_counted_without_changing_adaptive_ratings():
+    rated = [
+        OutcomeObservation(3, "", "autonomy_summarize", "", "failure", ()),
+        OutcomeObservation(4, "", "autonomy_reflect", "", "success", ()),
+        OutcomeObservation(5, "", "autonomy_reflect", "", "success", ()),
+    ]
+    observations = [
+        OutcomeObservation(1, "", "autonomy_index", "", "no_delta", ()),
+        OutcomeObservation(2, "", "autonomy_reflect", "", "no_delta", ()),
+        *rated,
+        *[
+            OutcomeObservation(event_id, "", "autonomy_reflect", "", "no_delta", ())
+            for event_id in range(6, 94)
+        ],
+    ]
+
+    stats = aggregate_outcomes(observations)
+    assert stats["autonomy_reflect"]["total_count"] == 91
+    assert stats["autonomy_reflect"]["rated_count"] == 2
+    assert stats["autonomy_reflect"]["no_delta_count"] == 89
+    assert stats["autonomy_reflect"]["success_count"] == 2
+    assert stats["autonomy_reflect"]["failure_count"] == 0
+    assert stats["autonomy_index"]["total_count"] == 1
+    assert stats["autonomy_index"]["rated_count"] == 0
+    assert stats["autonomy_index"]["no_delta_count"] == 1
+    assert suggest_policy_changes(stats) == suggest_policy_changes(
+        aggregate_outcomes(rated)
+    )
+
+
 def test_suggest_policy_changes():
     """Test policy suggestions."""
     stats = {

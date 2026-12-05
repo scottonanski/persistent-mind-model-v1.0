@@ -1,0 +1,20 @@
+{
+ "registration_format": "pmm-cd-registration/1",
+ "mechanism_id": "REPLACE-ME (must equal the adapter's MECHANISM_ID)",
+ "config_sha256": "REPLACE-ME (canonical SHA-256 of the adapter's CONFIG)",
+ "registered_at": "YYYY-MM-DDTHH:MM:SSZ (before any evaluation run)",
+ "deterministic": true,
+ "early_stop_path": false,
+ "interrupt_options": null,
+ "evaluation_informed": false,
+ "calibration_used": ["q-003", "q-008", "q-036"],
+ "model": {"name": null, "version": null},
+ "index": {"type": null, "search_mode": "exact", "approximation": null},
+ "temporal_use": "none",
+ "placement": "local",
+ "hardware": null,
+ "provider": null,
+ "sampling": null,
+ "isolation": "how the candidate is kept from reading labels, graph.json and the repository",
+ "notes": ""
+}

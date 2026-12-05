@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-12",
+  "timezone": "America/Edmonton",
+  "ollama_version": "0.40.15",
+  "loaded_models": [],
+  "installed_gemma4_latest_digest": "dc35e8d9c6061baa6f0fa870975ab6932e2542b579b13ea0f199fa4bb7300c9c",
+  "fresh_candidate_calls": 0,
+  "status": "comparison_unavailable",
+  "candidates": [
+    {
+      "mechanism_id": "embeddinggemma-300m-exact-v1",
+      "config_sha256": "881b4dae8c0453f71abb62423c7cb4c26cb02166dd48994cafade04396a6912c",
+      "expected_model": "embeddinggemma:300m",
+      "expected_digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+      "installed_digest": null,
+      "registered_ollama_version": "0.32.1",
+      "status": "missing_model"
+    },
+    {
+      "mechanism_id": "gemma4-12b-numbered-choices-v1",
+      "config_sha256": "12509db534ab535dbc0729b8b958ae362e4f6f9f4756a48a3f0b64d01f853b77",
+      "expected_model": "gemma4:12b",
+      "expected_digest": "4eb23ef187e2c5462566d6a1d3bbbc2f1346d0b4327cbb66d58fffbcc9b2b05c",
+      "installed_digest": null,
+      "registered_ollama_version": "0.32.1",
+      "status": "missing_model"
+    }
+  ]
+}

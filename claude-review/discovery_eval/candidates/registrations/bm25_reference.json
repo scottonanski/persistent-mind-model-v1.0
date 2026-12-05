@@ -1,0 +1,29 @@
+{
+ "registration_format": "pmm-cd-registration/1",
+ "mechanism_id": "bm25-reference-v1",
+ "config_sha256": "7c7940173dc43be84d4670e4ead2abf0b68a940b94f0d87b39b575994b52c7d8",
+ "registered_at": "2026-10-14T21:09:09Z",
+ "deterministic": true,
+ "early_stop_path": false,
+ "interrupt_options": null,
+ "evaluation_informed": false,
+ "calibration_used": [],
+ "model": {
+  "name": null,
+  "digest": null,
+  "ollama_version": null
+ },
+ "index": {
+  "type": "BM25 term index",
+  "search_mode": "exact",
+  "approximation": null
+ },
+ "temporal_use": "none",
+ "placement": "local",
+ "hardware": null,
+ "provider": null,
+ "sampling": null,
+ "isolation": "adapter receives only the harness-built input; run from a shell whose user cannot be asked to open labels, and the adapter code opens no files besides its own config",
+ "role": "reference only; never eligible",
+ "notes": ""
+}
