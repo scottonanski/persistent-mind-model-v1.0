@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+if ! command -v node >/dev/null || ! node -e 'process.exit(+process.versions.node.split(".")[0] < 20 ? 1 : 0)'; then
+  echo 'Nuance requires Node.js 20 or newer.' >&2
+  exit 1
+fi
+export PMM_NUANCE_PYTHON="${PMM_NUANCE_PYTHON:-$PWD/.venv/bin/python}"
+if ! command -v "$PMM_NUANCE_PYTHON" >/dev/null || ! "$PMM_NUANCE_PYTHON" -c 'import pmm.runtime.oneshot_cli' >/dev/null 2>&1; then
+  echo 'PMM is unavailable. Create the repo .venv and install PMM, or set PMM_NUANCE_PYTHON.' >&2
+  exit 1
+fi
+args=()
+if [[ -f .env ]]; then
+  args+=(--env-file=.env)
+fi
+exec node "${args[@]}" apps/nuance/server.mjs "$@"

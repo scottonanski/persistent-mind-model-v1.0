@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Persistent Mind Model · Mira</title>
+  <link rel="stylesheet" href="/app.css">
+  <script type="importmap">{"imports":{"@nuancelabs/js-sdk":"https://esm.sh/@nuancelabs/js-sdk@0.40.0"}}</script>
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div><h1>Persistent Mind Model</h1><p>Conversational embodiment</p></div>
+    <span id="connection" class="pill" data-state="offline" role="status">Disconnected</span>
+  </header>
+  <main>
+    <section class="call" aria-labelledby="mira-name">
+      <div class="stage" id="stage">
+        <video id="video" autoplay playsinline muted></video>
+        <audio id="audio" autoplay></audio>
+        <div id="placeholder" class="placeholder"><h2 id="mira-name">Mira</h2><p>Nuance audiovisual interface</p></div>
+        <button type="button" id="fullscreen" class="fullscreen" aria-label="Enter fullscreen" title="Fullscreen">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </button>
+      </div>
+      <div class="controls">
+        <button type="button" id="connect" class="primary" disabled>Connect</button>
+        <button type="button" id="mic" aria-pressed="false" disabled>Mute mic</button>
+        <button type="button" id="sound" aria-pressed="false">Mute sound</button>
+        <label class="volume">Volume <input id="volume" type="range" min="0" max="1" step=".05" value="1"></label>
+        <button type="button" id="transcript-toggle" aria-expanded="false" aria-controls="transcript">Transcript</button>
+      </div>
+      <div id="notice" class="notice" role="status" hidden></div>
+      <section class="transcript" id="transcript" hidden aria-label="Conversation transcript">
+        <div id="messages" role="log" aria-live="polite"></div>
+        <p id="no-messages">Your conversation will appear here.</p>
+      </section>
+    </section>
+
+    <aside class="settings" aria-labelledby="settings-title">
+      <div class="settings-header"><h2 id="settings-title">Cognitive engine</h2><p>Local inference</p></div>
+      <label for="model">Model</label>
+      <select id="model" disabled><option>Checking Ollama…</option></select>
+      <label for="ledger">Persistent ledger</label>
+      <div class="ledger-controls">
+        <select id="ledger" disabled><option>Experimental</option></select>
+        <button type="button" id="new-ledger" title="New experimental ledger" aria-label="New experimental ledger">+</button>
+      </div>
+      <dl class="statuses">
+        <div><dt>Nuance connection</dt><dd id="nuance-status" data-state="offline">Offline</dd></div>
+        <div><dt>PMM runtime</dt><dd id="pmm-status" data-state="offline">Checking</dd></div>
+      </dl>
+      <details>
+        <summary>Diagnostics</summary>
+        <p id="session-limit"></p>
+        <pre id="diagnostics" aria-label="Recent diagnostic events"></pre>
+        <button type="button" id="refresh">Refresh settings</button>
+      </details>
+    </aside>
+  </main>
+  <dialog id="ledger-dialog">
+    <form id="ledger-form">
+      <h2>New experimental ledger</h2>
+      <label for="ledger-name">Ledger name</label>
+      <input id="ledger-name" name="name" required maxlength="40" pattern="[a-z0-9][a-z0-9\-]*" placeholder="e.g. afternoon-conversations">
+      <p id="ledger-error" role="alert"></p>
+      <div class="dialog-actions"><button type="button" id="cancel-ledger">Cancel</button><button class="primary">Create</button></div>
+    </form>
+  </dialog>
+</body>
+</html>
